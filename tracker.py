@@ -50,6 +50,7 @@ CHURN = DATA / "churn.csv"              # gross adds / churn, one row per weekly
 PRICES = DATA / "app_prices.csv"        # APP daily close (Yahoo / Nasdaq / Stooq)
 VALUATION_XLSX = DATA / "APP_Dashboard.xlsx"   # Capital IQ export, updated manually
 VALUATION_TABS = {"pe": "PE NTM", "ev": "EVEBITDA NTM"}
+INAPP = DATA / "inapp.json"             # Section ③, written by inapp_sellers.py
 DASHBOARD = ROOT / "docs" / "index.html"
 TEMPLATE = ROOT / "dashboard_template.html"
 
@@ -400,6 +401,19 @@ def read_valuation() -> dict | None:
     return out or None
 
 
+# ── in-app supply (sellers.json, written by inapp_sellers.py) ────────────────
+def read_inapp() -> dict | None:
+    """Section ③ data. Missing or unreadable file -> None (the dashboard then
+    shows an empty state); it never breaks the BuiltWith build."""
+    if not INAPP.exists():
+        return None
+    try:
+        return json.loads(INAPP.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print(f"AVISO: no se pudo leer {INAPP.name} ({e}); sección ③ vacía.")
+        return None
+
+
 # ── dashboard ────────────────────────────────────────────────────────────────
 def build_dashboard(refresh_prices: bool = True) -> None:
     if refresh_prices:
@@ -421,6 +435,7 @@ def build_dashboard(refresh_prices: bool = True) -> None:
         "price_ticker": PRICE_TICKER,
         "restatements": restatements[-200:],
         "valuation": read_valuation(),
+        "inapp": read_inapp(),
     }
     html = TEMPLATE.read_text(encoding="utf-8").replace(
         "/*__DATA__*/null", json.dumps(payload, ensure_ascii=False).replace("</", "<\\/"))
