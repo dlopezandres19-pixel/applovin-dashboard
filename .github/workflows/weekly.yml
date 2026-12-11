@@ -24,6 +24,10 @@ jobs:
       - name: In-app sellers.json (AppLovin, Unity, Mintegral)
         run: python inapp_sellers.py
         continue-on-error: true
+      - name: In-app app-ads.txt (top games)
+        run: python inapp_appads.py
+        continue-on-error: true
+        timeout-minutes: 20
       - name: Pull BuiltWith and rebuild dashboard
         env:
           BUILTWITH_API_KEY: ${{ secrets.BUILTWITH_API_KEY }}
