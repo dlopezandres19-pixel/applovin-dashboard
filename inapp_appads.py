@@ -45,16 +45,23 @@ import requests
 
 DATA_DIR = os.environ.get("INAPP_DATA_DIR", "data")
 UNIVERSE_CSV = os.path.join(DATA_DIR, "game_universe.csv")
+UNIVERSE_META = os.path.join(DATA_DIR, "game_universe_meta.json")
 WEEKLY_CSV = os.path.join(DATA_DIR, "appads_weekly.csv")
 CHANGES_CSV = os.path.join(DATA_DIR, "appads_changes.csv")
 SNAP_DIR = os.path.join(DATA_DIR, "appads_snapshots")
 INAPP_JSON = os.path.join(DATA_DIR, "inapp.json")
 
 # ── universe settings ───────────────────────────────────────────────────────
-COUNTRIES = ["us", "gb", "de", "jp", "br"]
+# Apple's legacy RSS returns at most 100 games per chart (limit=200 is ignored),
+# so breadth comes from more storefronts. Adding a country here triggers an
+# automatic rebuild of the universe on the next run.
+# Chosen to cover the top-10 in-app ad revenue markets for mobile games
+# (Tenjin Q3 2026, iOS + Android), plus IT/ES. Russia left out on purpose.
+COUNTRIES = ["us", "jp", "gb", "ca", "de", "au", "fr", "kr",
+             "br", "mx", "tr", "sa", "it", "es"]
 CHARTS = ["topgrossingapplications", "topfreeapplications"]
 GENRE_GAMES = 6014
-CHART_LIMIT = 200
+CHART_LIMIT = 100
 UNIVERSE_DAYS = 28                 # rebuild the list of games every ~4 weeks
 LOOKUP_BATCH = 100
 LOOKUP_PAUSE_S = 3.5               # iTunes Search API allows ~20 calls/minute
@@ -196,7 +203,15 @@ def get_universe(run_date, refresh=False, get_json=http_get_json, pause=LOOKUP_P
     cur = read_csv(UNIVERSE_CSV)
     if cur and not refresh:
         age = (dt.date.fromisoformat(run_date) - dt.date.fromisoformat(cur[0]["universe_date"])).days
-        if 0 <= age < UNIVERSE_DAYS:
+        try:
+            with open(UNIVERSE_META, encoding="utf-8") as f:
+                built_with = set(json.load(f)["countries"])
+        except (OSError, ValueError, KeyError):     # older files: infer from the rows
+            built_with = {cc for r in cur for cc in r["countries"].split("|") if cc}
+        new_countries = set(COUNTRIES) - built_with
+        if new_countries:
+            print(f"[appads] new countries in config ({', '.join(sorted(new_countries))}); rebuilding universe")
+        elif 0 <= age < UNIVERSE_DAYS:
             return cur, False
     new = build_universe(run_date, get_json, pause)
     with_domain = sum(1 for r in new if r["domain"])
@@ -206,6 +221,9 @@ def get_universe(run_date, refresh=False, get_json=http_get_json, pause=LOOKUP_P
         if cur:
             return cur, False
     write_csv(UNIVERSE_CSV, UNIVERSE_FIELDS, new)
+    with open(UNIVERSE_META, "w", encoding="utf-8") as f:
+        json.dump({"countries": COUNTRIES, "charts": CHARTS, "per_chart": CHART_LIMIT,
+                   "built": run_date}, f)
     return new, True
 
 
@@ -404,6 +422,12 @@ def write_dashboard_json():
         with open(INAPP_JSON, encoding="utf-8") as f:
             blob = json.load(f)
     universe = read_csv(UNIVERSE_CSV)
+    try:
+        with open(UNIVERSE_META, encoding="utf-8") as f:
+            meta = json.load(f)
+    except (OSError, ValueError):
+        meta = {"countries": sorted({cc for r in universe for cc in r["countries"].split("|") if cc}),
+                "per_chart": CHART_LIMIT}
     blob["appads"] = {
         "networks": {**{k: v["label"] for k, v in NETWORKS.items()},
                      **{k: v["label"] for k, v in GROUPS.items()}},
@@ -412,8 +436,8 @@ def write_dashboard_json():
         "universe": {"date": universe[0]["universe_date"] if universe else "",
                      "games": len(universe),
                      "games_with_site": sum(1 for g in universe if g["domain"]),
-                     "countries": COUNTRIES, "charts": ["top grossing", "top free"],
-                     "per_chart": CHART_LIMIT},
+                     "countries": meta["countries"], "charts": ["top grossing", "top free"],
+                     "per_chart": meta.get("per_chart", CHART_LIMIT)},
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
     }
     os.makedirs(DATA_DIR, exist_ok=True)
