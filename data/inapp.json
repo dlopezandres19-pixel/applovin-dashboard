@@ -1,0 +1,66 @@
+{
+ "sellers": {
+  "networks": {
+   "applovin": "AppLovin",
+   "unity": "Unity (ironSource)",
+   "mintegral": "Mintegral"
+  },
+  "weekly": [
+   {
+    "run_date": "2026-12-11",
+    "network": "applovin",
+    "status": "baseline",
+    "url_used": "https://www.applovin.com/sellers.json",
+    "total_sellers": "6705",
+    "publishers": "6689",
+    "intermediaries": "10",
+    "both": "6",
+    "confidential": "56",
+    "unique_domains": "6464",
+    "gross_adds": "",
+    "churned": "",
+    "net_adds": "",
+    "churn_pct": "",
+    "file_version": "1.0",
+    "note": "first run \u2014 adds/churn start next week"
+   },
+   {
+    "run_date": "2026-12-11",
+    "network": "mintegral",
+    "status": "baseline",
+    "url_used": "https://www.mintegral.com/sellers.json",
+    "total_sellers": "2663",
+    "publishers": "2650",
+    "intermediaries": "13",
+    "both": "0",
+    "confidential": "0",
+    "unique_domains": "2577",
+    "gross_adds": "",
+    "churned": "",
+    "net_adds": "",
+    "churn_pct": "",
+    "file_version": "",
+    "note": "first run \u2014 adds/churn start next week"
+   },
+   {
+    "run_date": "2026-12-11",
+    "network": "unity",
+    "status": "baseline",
+    "url_used": "https://www.ironsrc.com/sellers.json",
+    "total_sellers": "6464",
+    "publishers": "6463",
+    "intermediaries": "1",
+    "both": "0",
+    "confidential": "0",
+    "unique_domains": "6237",
+    "gross_adds": "",
+    "churned": "",
+    "net_adds": "",
+    "churn_pct": "",
+    "file_version": "1",
+    "note": "first run \u2014 adds/churn start next week"
+   }
+  ],
+  "generated_at": "2026-12-11T19:59:10+00:00"
+ }
+}

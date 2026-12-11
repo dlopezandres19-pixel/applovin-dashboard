@@ -1,0 +1,4 @@
+run_date,network,status,url_used,total_sellers,publishers,intermediaries,both,confidential,unique_domains,gross_adds,churned,net_adds,churn_pct,file_version,note
+2026-12-11,applovin,baseline,https://www.applovin.com/sellers.json,6705,6689,10,6,56,6464,,,,,1.0,first run — adds/churn start next week
+2026-12-11,mintegral,baseline,https://www.mintegral.com/sellers.json,2663,2650,13,0,0,2577,,,,,,first run — adds/churn start next week
+2026-12-11,unity,baseline,https://www.ironsrc.com/sellers.json,6464,6463,1,0,0,6237,,,,,1,first run — adds/churn start next week
