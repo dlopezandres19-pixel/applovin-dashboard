@@ -545,6 +545,11 @@ const DATA = /*__DATA__*/null;
     const lastOk = n => [...dates].reverse().map(d => by[n] && by[n][d]).find(r => r && r.status === "ok");
 
     const latest = dates[dates.length - 1];
+    if (!rowsS.some(good)) {
+      document.getElementById("inappSub").textContent = `Public IAB sellers.json · ${dates.length} run${dates.length > 1 ? "s" : ""} so far`;
+      body.innerHTML = `<div class="panel"><div class="empty">No sellers.json file could be downloaded yet (last attempt ${fmtDate(latest)}). The reason for each network is in data/sellers_weekly.csv, column "note".</div></div>`;
+      return;
+    }
     const issues = nets.filter(n => by[n] && by[n][latest] && !good(by[n][latest]))
                        .map(n => `${label(n)}: ${by[n][latest].status === "suspect" ? "file shrank >30%, skipped" : "download failed"}`);
     document.getElementById("inappSub").textContent =
