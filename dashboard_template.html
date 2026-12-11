@@ -109,11 +109,11 @@
 <div class="header">
   <div class="header-left">
     <h1>AppLovin (APP) | GRAM Dashboard</h1>
-    <p>Axon Pixel Adoption (BuiltWith) · Valuation Multiples vs. Unity</p>
+    <p>Axon Pixel Adoption (BuiltWith) · In-App Supply (sellers.json · app-ads.txt) · Valuation Multiples vs. Unity</p>
   </div>
   <div class="header-right">
     <div class="date-badge" id="headerBadge"></div>
-    <div class="source-tag">Sources: BuiltWith Trends API (auto-weekly) · Capital IQ (NasdaqGS:APP, NYSE:U)</div>
+    <div class="source-tag">Sources: BuiltWith Trends API · IAB sellers.json &amp; app-ads.txt · Apple App Store charts (auto-weekly) · Capital IQ (NasdaqGS:APP, NYSE:U)</div>
   </div>
 </div>
 
@@ -176,39 +176,14 @@
     </div>
     <div class="panel full">
       <div class="panel-title">Data Quality — Restatements</div>
-      <div class="panel-subtitle">Each weekly run re-pulls the previous 6 weeks · Any change vs. the prior pull is logged here</div>
+      <div class="panel-subtitle">Each weekly run re-pulls the previous 6 weeks · Any change vs. the prior pull is logged here · 5 most recent shown</div>
       <div class="table-scroll" id="restatements"></div>
     </div>
   </div>
 
-  <!-- ══ SECTION 2: VALUATION ══ -->
+  <!-- ══ SECTION 2: IN-APP SUPPLY · sellers.json ══ -->
   <div class="section-header">
-    <div class="section-label">② Valuation</div>
-    <div class="section-line"></div>
-    <div class="section-sub" id="valSub"></div>
-  </div>
-
-  <div class="charts-row" id="valRow">
-    <div class="panel">
-      <div class="panel-title" id="peTitle">P/E NTM</div>
-      <div class="panel-sub">Capital IQ forward multiple · Monthly end-of-period</div>
-      <div class="val-tags" id="peTags"></div>
-      <div class="chart-wrap-tall"><canvas id="cPE"></canvas></div>
-      <div class="val-notes" id="peNotes"></div>
-    </div>
-    <div class="panel">
-      <div class="panel-title" id="evTitle">EV/EBITDA NTM</div>
-      <div class="panel-sub">Capital IQ forward multiple · Monthly end-of-period</div>
-      <div class="val-tags" id="evTags"></div>
-      <div class="chart-wrap-tall"><canvas id="cEV"></canvas></div>
-      <div class="val-notes" id="evNotes"></div>
-    </div>
-  </div>
-  <div class="source-line" id="valSource"></div>
-
-  <!-- ══ SECTION 3: IN-APP SUPPLY ══ -->
-  <div class="section-header">
-    <div class="section-label">③a In-App Supply — sellers.json</div>
+    <div class="section-label">② In-App Supply — sellers.json</div>
     <div class="section-line"></div>
     <div class="section-sub" id="inappSub"></div>
   </div>
@@ -232,9 +207,9 @@
     </div>
   </div>
 
-  <!-- ══ SECTION 3b: TOP GAMES (app-ads.txt) ══ -->
+  <!-- ══ SECTION 3: IN-APP SUPPLY · TOP GAMES (app-ads.txt) ══ -->
   <div class="section-header">
-    <div class="section-label">③b In-App Supply — Top Games (app-ads.txt)</div>
+    <div class="section-label">③ In-App Supply — Top Games (app-ads.txt)</div>
     <div class="section-line"></div>
     <div class="section-sub" id="appadsSub"></div>
   </div>
@@ -262,6 +237,31 @@
     </div>
   </div>
 
+  <!-- ══ SECTION 4: VALUATION ══ -->
+  <div class="section-header">
+    <div class="section-label">④ Valuation</div>
+    <div class="section-line"></div>
+    <div class="section-sub" id="valSub"></div>
+  </div>
+
+  <div class="charts-row" id="valRow">
+    <div class="panel">
+      <div class="panel-title" id="peTitle">P/E NTM</div>
+      <div class="panel-sub">Capital IQ forward multiple · Monthly end-of-period</div>
+      <div class="val-tags" id="peTags"></div>
+      <div class="chart-wrap-tall"><canvas id="cPE"></canvas></div>
+      <div class="val-notes" id="peNotes"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-title" id="evTitle">EV/EBITDA NTM</div>
+      <div class="panel-sub">Capital IQ forward multiple · Monthly end-of-period</div>
+      <div class="val-tags" id="evTags"></div>
+      <div class="chart-wrap-tall"><canvas id="cEV"></canvas></div>
+      <div class="val-notes" id="evNotes"></div>
+    </div>
+  </div>
+  <div class="source-line" id="valSource"></div>
+
   <!-- Methodology -->
   <div class="method">
     <div class="method-title">📊 Data Sources &amp; Methodology</div>
@@ -271,9 +271,9 @@
       <div class="note-item"><div class="note-num">③</div><div class="note-text"><strong>Publication lag:</strong> BuiltWith publishes each week roughly 2–3 weeks later. Unpublished weeks are left out (not shown as 0% growth) and filled in automatically by later runs.</div></div>
       <div class="note-item"><div class="note-num">④</div><div class="note-text"><strong>Restatements:</strong> BuiltWith re-crawls and can revise past weeks. The series always shows the latest figures; revisions are logged in the Data Quality table.</div></div>
       <div class="note-item"><div class="note-num">⑤</div><div class="note-text"><strong>Churn &amp; traffic tiers:</strong> "Expired" sites are only reported for BuiltWith's current snapshot, so gross adds and churn are built run-to-run from the weekly runs forward; churn is net of sites that return from expired to live. Top 1M / 100k / 10k use BuiltWith's periodically refreshed traffic-rank list — a one-week step across all tiers (e.g. late Sep-2026) can reflect a list refresh rather than new large merchants.</div></div>
-      <div class="note-item"><div class="note-num">⑥</div><div class="note-text"><strong>Valuation:</strong> Capital IQ NTM P/E (SP_PE_FWD) and NTM EV/EBITDA (SP_TEV_EBITDA_FWD), monthly end-of-period; the latest point is the workbook's pricing date. "NM" (not meaningful) values are left blank. Updated manually from APP_Dashboard.xlsx. APP share price on the pixel chart: daily close (Yahoo Finance / Nasdaq), last close on or before each Saturday; refreshed on every run.</div></div>
-      <div class="note-item"><div class="note-num">⑦</div><div class="note-text"><strong>In-app supply (sellers.json):</strong> public IAB sellers.json files of AppLovin, Unity (ironSource) and Mintegral, downloaded every weekly run. Counts are distinct seller_ids; adds and churn come from comparing the full ID lists with the previous accepted run. A file that fails to download, or shrinks by more than 30%, is flagged and skipped so it never shows up as churn. History starts with the first automated run.</div></div>
-      <div class="note-item"><div class="note-num">⑧</div><div class="note-text"><strong>Top games (app-ads.txt):</strong> universe = App Store top grossing + top free games in several countries (Apple public RSS), with each developer's website from the iTunes Lookup API; rebuilt every ~4 weeks. Each developer's app-ads.txt is downloaded weekly. Adds/drops compare only developers with a valid file in both runs, so a site that is down for a week is not counted as a drop; a run where more than 30% of sites fail is flagged and not used as the comparison base. Android is covered implicitly: the file lives on the developer's website, shared by its iOS and Android games.</div></div>
+      <div class="note-item"><div class="note-num">⑥</div><div class="note-text"><strong>In-app supply (sellers.json):</strong> public IAB sellers.json files of AppLovin, Unity (ironSource) and Mintegral, downloaded every weekly run. Counts are distinct seller_ids; adds and churn come from comparing the full ID lists with the previous accepted run. A file that fails to download, or shrinks by more than 30%, is flagged and skipped so it never shows up as churn. History starts with the first automated run.</div></div>
+      <div class="note-item"><div class="note-num">⑦</div><div class="note-text"><strong>Top games (app-ads.txt):</strong> universe = App Store top grossing + top free games in several countries (Apple public RSS), with each developer's website from the iTunes Lookup API; rebuilt every ~4 weeks. Each developer's app-ads.txt is downloaded weekly. Adds/drops compare only developers with a valid file in both runs, so a site that is down for a week is not counted as a drop; a run where more than 30% of sites fail is flagged and not used as the comparison base. Android is covered implicitly: the file lives on the developer's website, shared by its iOS and Android games.</div></div>
+      <div class="note-item"><div class="note-num">⑧</div><div class="note-text"><strong>Valuation:</strong> Capital IQ NTM P/E (SP_PE_FWD) and NTM EV/EBITDA (SP_TEV_EBITDA_FWD), monthly end-of-period; the latest point is the workbook's pricing date. "NM" (not meaningful) values are left blank. Updated manually from APP_Dashboard.xlsx. APP share price on the pixel chart: daily close (Yahoo Finance / Nasdaq), last close on or before each Saturday; refreshed on every run.</div></div>
     </div>
   </div>
 
@@ -488,10 +488,15 @@ const DATA = /*__DATA__*/null;
 
   const rs = DATA.restatements || [];
   const FIELD = {live:"Live", top_1m:"Top 1M", hundred_k:"Top 100k", ten_k:"Top 10k"};
-  document.getElementById("restatements").innerHTML = rs.length
-    ? `<table class="data-table"><thead><tr><th>Week</th><th>Metric</th><th>Previous</th><th>Revised</th><th>Change</th><th>Detected</th></tr></thead><tbody>${
-        [...rs].reverse().map(r => `<tr><td>${fmtDate(r.as_of)}</td><td>${FIELD[r.field] || r.field}</td><td>${fmt(num(r.old_value))}</td><td>${fmt(num(r.new_value))}</td><td class="${cls(num(r.diff))}">${sign(num(r.diff), 0, "")}</td><td>${fmtDate(r.detected_at_utc.slice(0,10))}</td></tr>`).join("")}</tbody></table>`
-    : '<div class="empty" style="padding:22px 10px;">No revisions detected so far.</div>';
+  const rsRow = r => `<tr><td>${fmtDate(r.as_of)}</td><td>${FIELD[r.field] || r.field}</td><td>${fmt(num(r.old_value))}</td><td>${fmt(num(r.new_value))}</td><td class="${cls(num(r.diff))}">${sign(num(r.diff), 0, "")}</td><td>${fmtDate(r.detected_at_utc.slice(0,10))}</td></tr>`;
+  const rsTable = list => `<table class="data-table"><thead><tr><th>Week</th><th>Metric</th><th>Previous</th><th>Revised</th><th>Change</th><th>Detected</th></tr></thead><tbody>${list.map(rsRow).join("")}</tbody></table>`;
+  const rsNewest = [...rs].reverse();          // most recent detections first
+  const RS_SHOW = 5;
+  document.getElementById("restatements").innerHTML = !rs.length
+    ? '<div class="empty" style="padding:22px 10px;">No revisions detected so far.</div>'
+    : rsTable(rsNewest.slice(0, RS_SHOW)) + (rsNewest.length > RS_SHOW
+        ? `<details class="more"><summary>Show ${fmt(rsNewest.length - RS_SHOW)} older revision${rsNewest.length - RS_SHOW > 1 ? "s" : ""}</summary><div class="table-scroll">${rsTable(rsNewest.slice(RS_SHOW))}</div></details>`
+        : "");
 
   // ── valuation ──
   const PEER_COLORS = ['#e8a020', '#6B4EAF', '#1a7a6e'];
@@ -554,7 +559,7 @@ const DATA = /*__DATA__*/null;
     });
   }
 
-  // ── Section ③: in-app supply (sellers.json + app-ads.txt) ──
+  // ── Sections ② and ③: in-app supply (sellers.json + app-ads.txt) ──
   renderSellers();
   renderAppads();
 
