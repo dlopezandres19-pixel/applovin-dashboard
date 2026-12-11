@@ -208,7 +208,7 @@
 
   <!-- ══ SECTION 3: IN-APP SUPPLY ══ -->
   <div class="section-header">
-    <div class="section-label">③ In-App Supply — sellers.json</div>
+    <div class="section-label">③a In-App Supply — sellers.json</div>
     <div class="section-line"></div>
     <div class="section-sub" id="inappSub"></div>
   </div>
@@ -232,6 +232,36 @@
     </div>
   </div>
 
+  <!-- ══ SECTION 3b: TOP GAMES (app-ads.txt) ══ -->
+  <div class="section-header">
+    <div class="section-label">③b In-App Supply — Top Games (app-ads.txt)</div>
+    <div class="section-line"></div>
+    <div class="section-sub" id="appadsSub"></div>
+  </div>
+
+  <div id="appadsBody">
+    <div class="kpi-row" id="appadsKpis"></div>
+    <div class="charts-row" style="margin-top:18px;">
+      <div class="panel full">
+        <div class="panel-title">Share of Top Games Monetizing with Each Network</div>
+        <div class="panel-subtitle">% of top games whose developer lists the network as DIRECT in app-ads.txt · Weekly</div>
+        <div class="chart-wrap-tall"><canvas id="cAppads"></canvas></div>
+        <div class="val-notes" id="appadsNotes"></div>
+        <div class="chart-def"><strong>What this shows:</strong> every developer that sells ads inside its games publishes an <em>app-ads.txt</em> file on its website, listing the ad networks authorised to sell that inventory. <strong>DIRECT</strong> means the developer has its own account with the network. We take a fixed list of top games (App Store top grossing + top free, Games category, <span id="appadsUniverse"></span>), find each developer's website, download its app-ads.txt every week and count the share of top games whose developer lists each network as DIRECT. Each developer counts once per top game it publishes. Only developers with a valid app-ads.txt are in the denominator — games that show no ads (e.g. purely in-app-purchase titles) usually have no file and are left out. The list of games is rebuilt every ~4 weeks; a step on that date can reflect the new list rather than a real change.</div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">Latest Snapshot by Network</div>
+        <div class="panel-subtitle">% of top games · DIRECT vs. listed only via resellers</div>
+        <div class="chart-wrap-tall"><canvas id="cAppadsBar"></canvas></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">Games That Added or Dropped AppLovin</div>
+        <div class="panel-subtitle" id="appadsChangesSub">Latest run vs. previous</div>
+        <div class="table-scroll" id="appadsChanges"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Methodology -->
   <div class="method">
     <div class="method-title">📊 Data Sources &amp; Methodology</div>
@@ -243,6 +273,7 @@
       <div class="note-item"><div class="note-num">⑤</div><div class="note-text"><strong>Churn &amp; traffic tiers:</strong> "Expired" sites are only reported for BuiltWith's current snapshot, so gross adds and churn are built run-to-run from the weekly runs forward; churn is net of sites that return from expired to live. Top 1M / 100k / 10k use BuiltWith's periodically refreshed traffic-rank list — a one-week step across all tiers (e.g. late Sep-2026) can reflect a list refresh rather than new large merchants.</div></div>
       <div class="note-item"><div class="note-num">⑥</div><div class="note-text"><strong>Valuation:</strong> Capital IQ NTM P/E (SP_PE_FWD) and NTM EV/EBITDA (SP_TEV_EBITDA_FWD), monthly end-of-period; the latest point is the workbook's pricing date. "NM" (not meaningful) values are left blank. Updated manually from APP_Dashboard.xlsx. APP share price on the pixel chart: daily close (Yahoo Finance / Nasdaq), last close on or before each Saturday; refreshed on every run.</div></div>
       <div class="note-item"><div class="note-num">⑦</div><div class="note-text"><strong>In-app supply (sellers.json):</strong> public IAB sellers.json files of AppLovin, Unity (ironSource) and Mintegral, downloaded every weekly run. Counts are distinct seller_ids; adds and churn come from comparing the full ID lists with the previous accepted run. A file that fails to download, or shrinks by more than 30%, is flagged and skipped so it never shows up as churn. History starts with the first automated run.</div></div>
+      <div class="note-item"><div class="note-num">⑧</div><div class="note-text"><strong>Top games (app-ads.txt):</strong> universe = App Store top grossing + top free games in several countries (Apple public RSS), with each developer's website from the iTunes Lookup API; rebuilt every ~4 weeks. Each developer's app-ads.txt is downloaded weekly. Adds/drops compare only developers with a valid file in both runs, so a site that is down for a week is not counted as a drop; a run where more than 30% of sites fail is flagged and not used as the comparison base. Android is covered implicitly: the file lives on the developer's website, shared by its iOS and Android games.</div></div>
     </div>
   </div>
 
@@ -523,8 +554,95 @@ const DATA = /*__DATA__*/null;
     });
   }
 
-  // ── Section ③: in-app supply (sellers.json) ──
+  // ── Section ③: in-app supply (sellers.json + app-ads.txt) ──
   renderSellers();
+  renderAppads();
+
+  function renderAppads() {
+    const A = DATA.inapp && DATA.inapp.appads;
+    const body = document.getElementById("appadsBody");
+    if (!A || !(A.weekly || []).length) {
+      body.innerHTML = '<div class="panel"><div class="empty">Top-games data starts with the first automated run of inapp_appads.py.</div></div>';
+      return;
+    }
+    const NUMK = ["domains_total","domains_ok","domains_no_file","domains_error","apps_total","apps_ok","direct_domains","direct_apps","direct_pct_apps","direct_pct_domains","any_apps","any_pct_apps","adds","drops","compared_domains"];
+    const rowsA = A.weekly.map(r => { const o = {...r}; NUMK.forEach(k => o[k] = num(o[k])); return o; });
+    const runs = rowsA.filter(r => r.network === "_run");
+    const goodRuns = runs.filter(r => r.status === "ok").map(r => r.run_date).sort();
+    const dates = goodRuns;
+    const by = {}; rowsA.forEach(r => (by[r.network] = by[r.network] || {})[r.run_date] = r);
+    const label = n => A.networks[n] || n;
+    const lastRun = runs[runs.length - 1];
+    const U = A.universe || {};
+    document.getElementById("appadsUniverse").textContent =
+      `${(U.countries || []).map(c => c.toUpperCase()).join(", ")}; top ${U.per_chart || ""} per chart · ${fmt(U.games)} games, list of ${fmtDate(U.date)}`;
+    document.getElementById("appadsSub").textContent =
+      `App Store top games · ${fmt(U.games)} games, ${fmt(lastRun.domains_total)} developer sites · Weekly · n=${dates.length} run${dates.length === 1 ? "" : "s"}` +
+      (lastRun.status !== "ok" ? ` · ⚠ last run (${fmtDate(lastRun.run_date)}) skipped: ${fmt(lastRun.domains_error)} of ${fmt(lastRun.domains_total)} sites failed` : "");
+    if (!dates.length) {
+      body.innerHTML = '<div class="panel"><div class="empty">No successful run yet — see data/appads_weekly.csv.</div></div>';
+      return;
+    }
+    const L = dates[dates.length - 1], P = dates.length > 1 ? dates[dates.length - 2] : null;
+    const cur = n => by[n] && by[n][L], prv = n => P && by[n] && by[n][P];
+    const dpp = n => cur(n) && prv(n) && cur(n).direct_pct_apps !== null && prv(n).direct_pct_apps !== null
+      ? +(cur(n).direct_pct_apps - prv(n).direct_pct_apps).toFixed(2) : null;
+    const pct1 = v => v === null || v === undefined ? "–" : fmt(v, 1) + "%";
+    const al = cur("applovin") || {}, run = by._run[L];
+    const kp = [
+      { stripe:"var(--c-app)", label:"Top games with AppLovin", value:pct1(al.direct_pct_apps), extra: dpp("applovin") !== null ? pill(dpp("applovin"), 1, " pp") : "",
+        sub:`${fmt(al.direct_apps)} of ${fmt(al.apps_ok)} games · ${al.adds === null ? "changes start next week" : `+${fmt(al.adds)} / −${fmt(al.drops)} developers`}` },
+      { stripe:"var(--c-peer1)", label:label("unity_all"), value:pct1(cur("unity_all") && cur("unity_all").direct_pct_apps), extra: dpp("unity_all") !== null ? pill(dpp("unity_all"), 1, " pp") : "",
+        sub:`Unity Ads ${pct1(cur("unity") && cur("unity").direct_pct_apps)} · ironSource ${pct1(cur("ironsource") && cur("ironsource").direct_pct_apps)}` },
+      { stripe:"var(--c-peer3)", label:label("mintegral"), value:pct1(cur("mintegral") && cur("mintegral").direct_pct_apps), extra: dpp("mintegral") !== null ? pill(dpp("mintegral"), 1, " pp") : "", sub:"% of top games, DIRECT" },
+      { stripe:"var(--c-peer2)", label:label("google"), value:pct1(cur("google") && cur("google").direct_pct_apps), extra: dpp("google") !== null ? pill(dpp("google"), 1, " pp") : "", sub:"% of top games, DIRECT" },
+      { stripe:"var(--accent-light)", label:"Coverage", value:`${fmt(run.domains_ok)} / ${fmt(run.domains_total)}`, extra:"",
+        sub:`Developer sites with a valid app-ads.txt · ${fmt(run.apps_ok)} of ${fmt(run.apps_total)} games · ${fmt(run.domains_error)} unreachable` },
+    ];
+    document.getElementById("appadsKpis").innerHTML = kp.map(k =>
+      `<div class="kpi-card" style="--stripe:${k.stripe}"><div class="kpi-label">${k.label}</div><div class="kpi-value">${k.value}</div>${k.extra}<div class="kpi-sub">${k.sub}</div></div>`).join("");
+
+    const LINE_NETS = [["applovin",'#1b3a5c'],["unity_all",'#e8a020'],["mintegral",'#1a7a6e'],["google",'#6B4EAF'],["meta",'#98a2b3']];
+    const lo = opts("%", 1, true);
+    lo.plugins.tooltip.callbacks.title = c => fmtDate(c[0].label);
+    lo.scales.y.min = 0; lo.scales.y.max = 100;
+    new Chart(document.getElementById("cAppads"), {
+      type:'line',
+      data:{labels:dates, datasets:LINE_NETS.filter(([n]) => by[n]).map(([n, c]) => lineDs(label(n), dates.map(d => by[n][d] ? by[n][d].direct_pct_apps : null), c,
+        {pointRadius: dates.length < 6 ? 3 : 0, borderWidth: n === "applovin" ? 2.25 : 1.75}))},
+      options:lo, plugins:[quarterPlugin(dates)],
+    });
+    const gap = cur("unity_all") && al.direct_pct_apps !== null ? al.direct_pct_apps - cur("unity_all").direct_pct_apps : null;
+    document.getElementById("appadsNotes").innerHTML =
+      `<div class="val-note">${pct1(al.direct_pct_apps)} of top games monetize with AppLovin (DIRECT) as of ${fmtDate(L)}` +
+      (gap !== null ? ` — ${fmt(Math.abs(gap), 1)} pp ${gap >= 0 ? "above" : "below"} Unity incl. ironSource (${pct1(cur("unity_all").direct_pct_apps)})` : "") + `.</div>`;
+
+    const BAR_NETS = ["applovin","unity_all","unity","ironsource","mintegral","google","meta"].filter(n => cur(n))
+      .sort((a, b) => (cur(b).direct_pct_apps || 0) - (cur(a).direct_pct_apps || 0));
+    const bo = opts("%", 1, true);
+    bo.indexAxis = 'y';
+    bo.scales = { x:{stacked:true, min:0, max:100, grid:GRID_X, ticks:{...TICK, callback:v => v + "%"}},
+                  y:{stacked:true, grid:{display:false}, ticks:{...TICK, font:{size:10}}} };
+    bo.plugins.tooltip.callbacks.title = c => c[0].label;
+    bo.plugins.tooltip.callbacks.label = c => ` ${c.dataset.label}: ${fmt(c.parsed.x, 1)}%`;
+    new Chart(document.getElementById("cAppadsBar"), {
+      type:'bar',
+      data:{labels:BAR_NETS.map(label), datasets:[
+        {label:'DIRECT', data:BAR_NETS.map(n => cur(n).direct_pct_apps), backgroundColor:BAR_NETS.map(n => n === "applovin" ? '#1b3a5c' : '#2e6da4'), borderRadius:2, maxBarThickness:16},
+        {label:'Reseller only', data:BAR_NETS.map(n => Math.max(0, (cur(n).any_pct_apps || 0) - (cur(n).direct_pct_apps || 0))), backgroundColor:'#bdd4f0', borderRadius:2, maxBarThickness:16},
+      ]}, options:bo,
+    });
+
+    const ch = (A.changes || []).filter(c => c.network === "applovin" && c.run_date === L);
+    document.getElementById("appadsChangesSub").textContent = P ? `${fmtDate(L)} vs. ${fmtDate(P)} · developers whose app-ads.txt changed` : "Starts after two successful runs";
+    document.getElementById("appadsChanges").innerHTML = !P
+      ? '<div class="empty" style="padding:22px 10px;">Changes appear from the second weekly run.</div>'
+      : !ch.length ? '<div class="empty" style="padding:22px 10px;">No developer added or dropped AppLovin this week.</div>'
+      : `<table class="data-table"><thead><tr><th>Change</th><th>Top game</th><th>Developer site</th><th>Games in top</th></tr></thead><tbody>${
+          ch.sort((a, b) => (+b.games_in_top) - (+a.games_in_top)).slice(0, 25).map(c =>
+            `<tr><td class="${c.change === "added" ? "pos" : "neg"}">${c.change === "added" ? "▲ Added" : "▼ Dropped"}</td><td>${c.top_game.replace(/</g, "&lt;")}</td><td>${c.domain}</td><td>${fmt(+c.games_in_top)}</td></tr>`).join("")}</tbody></table>` +
+          (ch.length > 25 ? `<div class="val-note" style="margin-top:8px;">+${ch.length - 25} more in data/appads_changes.csv</div>` : "");
+  }
   function renderSellers() {
     const S = DATA.inapp && DATA.inapp.sellers;
     const body = document.getElementById("inappBody");
