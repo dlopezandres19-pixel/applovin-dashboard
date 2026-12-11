@@ -1,0 +1,9 @@
+run_date,network,status,universe_date,domains_total,domains_ok,domains_no_file,domains_error,apps_total,apps_ok,direct_domains,direct_apps,direct_pct_apps,direct_pct_domains,any_apps,any_pct_apps,adds,drops,compared_domains,note
+2026-12-11,_run,ok,2026-12-11,255,205,30,20,335,283,,,,,,,,,,universe rebuilt; first run — changes start next week
+2026-12-11,applovin,ok,2026-12-11,,205,,,,283,161,238,84.1,78.54,239,84.45,,,,
+2026-12-11,google,ok,2026-12-11,,205,,,,283,191,269,95.05,93.17,270,95.41,,,,
+2026-12-11,ironsource,ok,2026-12-11,,205,,,,283,130,189,66.78,63.41,189,66.78,,,,
+2026-12-11,meta,ok,2026-12-11,,205,,,,283,150,214,75.62,73.17,255,90.11,,,,
+2026-12-11,mintegral,ok,2026-12-11,,205,,,,283,130,193,68.2,63.41,233,82.33,,,,
+2026-12-11,unity,ok,2026-12-11,,205,,,,283,157,231,81.63,76.59,232,81.98,,,,
+2026-12-11,unity_all,ok,2026-12-11,,205,,,,283,163,238,84.1,79.51,239,84.45,,,,
