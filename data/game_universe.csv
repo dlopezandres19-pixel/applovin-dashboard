@@ -1,390 +1,685 @@
 app_id,name,developer,seller_url,domain,countries,charts,best_rank,universe_date
-1621328561,MONOPOLY GO!,"Scopely, Inc.",https://scopely.com/,scopely.com,br|de|gb|us,free|grossing,1,2026-12-11
-431946152,Roblox,Roblox Corporation,http://www.roblox.com/,roblox.com,br|de|gb|jp|us,free|grossing,1,2026-12-11
-1623318294,Gossip Harbor®: Merge & Story,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,br|de|gb|jp|us,free|grossing,1,2026-12-11
-6831317859,Tidy Room!,Circle Games,https://circle.gs,circle.gs,br|de|gb|jp|us,free|grossing,1,2026-12-11
-6829605223,Tidy House: Clean Room Sort,Shycheese,https://shycheese.com,shycheese.com,br|de|gb|jp|us,free,1,2026-12-11
+1621328561,MONOPOLY GO!,"Scopely, Inc.",https://scopely.com/,scopely.com,au|br|ca|de|es|fr|gb|it|mx|sa|tr|us,free|grossing,1,2026-12-11
+431946152,Roblox,Roblox Corporation,http://www.roblox.com/,roblox.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|us,free|grossing,1,2026-12-11
+1623318294,Gossip Harbor®: Merge & Story,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,1,2026-12-11
+1300146617,Free Fire x NARUTO SHIPPUDEN,GARENA INTERNATIONAL I PRIVATE LIMITED,,,au|br|de|es|fr|it|mx|sa|tr|us,free|grossing,1,2026-12-11
+1243005112,Lightning Link Casino Slots,Product Madness,http://www.productmadness.com,productmadness.com,au|ca|fr|us,grossing,1,2026-12-11
+6831317859,Tidy Room!,Circle Games,https://circle.gs,circle.gs,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|us,free|grossing,1,2026-12-11
+1117270703,eFootball™,KONAMI,https://img.konami.com/games/,img.konami.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,1,2026-12-11
+6829605223,Tidy House: Clean Room Sort,Shycheese,https://shycheese.com,shycheese.com,au|br|ca|de|es|fr|gb|jp|kr|mx|sa|tr|us,free,1,2026-12-11
 658511662,モンスターストライク,"XFLAG, Inc.",http://www.monster-strike.com,monster-strike.com,jp,grossing,1,2026-12-11
-1482155847,Royal Match,Dream Games,https://www.dreamgames.com,dreamgames.com,br|de|gb|jp|us,grossing,2,2026-12-11
-329218549,Chess.com - Play and Learn,Chess.com,https://www.chess.com,chess.com,br|de|gb|us,free|grossing,2,2026-12-11
-1117270703,eFootball™,KONAMI,https://img.konami.com/games/,img.konami.com,br|de|gb|jp|us,free|grossing,2,2026-12-11
-6816267506,Projeto Grau 2,Anderson Mateus de Lima,https://api.projetograu.com/,api.projetograu.com,br,free,2,2026-12-11
-553834731,Candy Crush Saga,King,https://candycrush.com/,candycrush.com,br|de|gb|jp|us,free|grossing,3,2026-12-11
-1300146617,Free Fire x NARUTO SHIPPUDEN,GARENA INTERNATIONAL I PRIVATE LIMITED,,,br|de|us,free|grossing,3,2026-12-11
-406889139,Coin Master,Moon Active,http://www.moonactive.com,moonactive.com,br|de|gb|us,free|grossing,3,2026-12-11
-6752672568,Block Out! - Color Sort Puzzle,Grand Games A.Ş.,https://grand.gs/,grand.gs,br|de|gb|jp|us,free|grossing,3,2026-12-11
+1474589366,리니지M,NC Corp.,https://lineagem.plaync.com/,lineagem.plaync.com,kr,grossing,1,2026-12-11
+6840443674,Grandma: Black Sea,Batn Yuksel,https://ryuatelier.org,ryuatelier.org,tr,free,1,2026-12-11
+1482155847,Royal Match,Dream Games,https://www.dreamgames.com,dreamgames.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,2,2026-12-11
+553834731,Candy Crush Saga,King,https://candycrush.com/,candycrush.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,2,2026-12-11
+406889139,Coin Master,Moon Active,http://www.moonactive.com,moonactive.com,au|br|ca|de|es|fr|gb|it|mx|tr|us,free|grossing,2,2026-12-11
+6752672568,Block Out! - Color Sort Puzzle,Grand Games A.Ş.,https://grand.gs/,grand.gs,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,2,2026-12-11
+1330123889,PUBG MOBILE,Tencent Mobile International Limited,,,au|br|ca|de|es|fr|gb|it|mx|sa|tr|us,free|grossing,2,2026-12-11
+329218549,Chess.com - Play and Learn,Chess.com,https://www.chess.com,chess.com,au|br|ca|de|es|fr|gb|it|kr|mx|sa|tr|us,free|grossing,2,2026-12-11
+6761760135,Meowdoku!,Oakever Games,https://oakevergames.com/,oakevergames.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,2,2026-12-11
+6744975195,Sled Surfers,Crazy Labs,https://crazylabs.com/,crazylabs.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,2,2026-12-11
+6739616715,메이플 키우기,NEXON Company,https://nexon.com,nexon.com,kr,free|grossing,2,2026-12-11
+6816267506,Projeto Grau 2,Anderson Mateus de Lima,https://api.projetograu.com/,api.projetograu.com,br|es|mx,free,2,2026-12-11
+6837317440,Mesai: Istanbul Delivery,IBRAHIM OZCAN,https://mesai.appscreenstudio.com,mesai.appscreenstudio.com,tr,free,2,2026-12-11
+6770556495,Kill Democracy,BBDO Games,https://bbdo.es/,bbdo.es,es,free,2,2026-12-11
+6483539426,Fortnite,Epic Games Inc.,https://www.fortnite.com/,fortnite.com,au|br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,free|grossing,3,2026-12-11
+1423046460,Paper.io 2,Voodoo,https://www.voodoo.io,voodoo.io,au|br|de|es|fr|gb|it|sa|tr|us,free,3,2026-12-11
 493470467,パズル＆ドラゴンズ,"GungHo Online Entertainment, Inc.",https://pad.gungho.jp/,pad.gungho.jp,jp,grossing,3,2026-12-11
 6836667873,[777Real] スマスロ 獣王,"Sammy Networks Co., Ltd.",,,jp,free,3,2026-12-11
+6482291732,운빨존많겜,111%,http://www.111percent.net,111percent.net,kr,free|grossing,3,2026-12-11
+6784551416,소울시프트 리:본,PLAYLINKS Corp.,https://playlinks.com,playlinks.com,kr,free,3,2026-12-11
 6822300027,LigaFoot Manager,Alexandre Rangel,https://ligafoot.app,ligafoot.app,br,free|grossing,3,2026-12-11
-6761760135,Meowdoku!,Oakever Games,https://oakevergames.com/,oakevergames.com,br|de|gb|jp|us,free,4,2026-12-11
+649260774,101 YüzBir Okey Plus,Zynga Inc.,https://www.zynga.com/games/101-okey-plus/,zynga.com,tr,free|grossing,3,2026-12-11
+6754755269,playus: Minigiochi Arena,Dapps Pte. Ltd.,https://playus.club,playus.club,es|it,free,3,2026-12-11
+6448786147,Last War:Survival,FUNFLY PTE. LTD.,,,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,grossing,4,2026-12-11
+6801607933,Idle Missile - Evolve Game,Voodoo,https://www.voodoo.io/,voodoo.io,au|ca|de|fr|gb|sa|tr|us,free,4,2026-12-11
 1439417234,ドラゴンクエストウォーク 歩く楽しみが増える位置情報ゲーム,SQUARE ENIX,https://www.dragonquest.jp/walk/,dragonquest.jp,jp,grossing,4,2026-12-11
-6443575749,Whiteout Survival,Century Games Pte. Ltd.,https://www.centurygames.com/,centurygames.com,br|de|gb|jp|us,free|grossing,5,2026-12-11
-6740699102,Hole It 3D,SUPERSONIC STUDIOS LTD,https://supersonic.com/,supersonic.com,br|de|gb|jp|us,free|grossing,5,2026-12-11
-6776621908,Petit Planet,COGNOSPHERE PTE. LTD.,https://planet.hoyoverse.com/en-us/home,planet.hoyoverse.com,de|jp|us,free|grossing,5,2026-12-11
-1606549505,Royal Kingdom,Dream Games,https://www.dreamgames.com,dreamgames.com,br|de|gb|jp|us,free|grossing,6,2026-12-11
-529479190,Clash of Clans,Supercell,https://help.supercellsupport.com/clash-of-clans/en/,help.supercellsupport.com,br|de|gb|jp|us,grossing,6,2026-12-11
-6499209744,Magic Sort!,Grand Games A.Ş.,https://grand.gs/,grand.gs,br|de|gb|jp|us,free|grossing,6,2026-12-11
-6744975195,Sled Surfers,Crazy Labs,https://crazylabs.com/,crazylabs.com,br|de|gb|jp|us,free,6,2026-12-11
-6746743297,Bus Fever Party!,Lumi Games,https://faithmobile.online/,faithmobile.online,br|de|gb|jp|us,free,6,2026-12-11
+1478371252,FC 모바일,NEXON Company,https://fcmobile.nexon.com/,fcmobile.nexon.com,kr,free|grossing,4,2026-12-11
+6779879945,왕검 키우기 : 방치형 RPG,Zozic Games Inc.,https://zozicgames.blogspot.com/,zozicgames.blogspot.com,kr,free,4,2026-12-11
+6840003543,Bi Çay?: Çay Ocağı Simülatörü,ARCINTL,https://arcticalintelligence.com,arcticalintelligence.com,tr,free,4,2026-12-11
+6739554056,Kingshot,Century Games Pte. Ltd.,,,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,5,2026-12-11
+6443575749,Whiteout Survival,Century Games Pte. Ltd.,https://www.centurygames.com/,centurygames.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,5,2026-12-11
+1105855019,Gardenscapes,Playrix,https://www.playrix.com/gardenscapes/index.html,playrix.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,5,2026-12-11
+6740699102,Hole It 3D,SUPERSONIC STUDIOS LTD,https://supersonic.com/,supersonic.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,5,2026-12-11
+6767834940,Top Lords,GAME SPARK PTE. LTD.,,,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,5,2026-12-11
+6776621908,Petit Planet,COGNOSPHERE PTE. LTD.,https://planet.hoyoverse.com/en-us/home,planet.hoyoverse.com,au|ca|de|es|fr|it|jp|kr|us,free|grossing,5,2026-12-11
+6746743297,Bus Fever Party!,Lumi Games,https://faithmobile.online/,faithmobile.online,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,5,2026-12-11
+6812733413,Last Combat: Z Shooter,PIXEL KING PTE. LTD.,https://pixelking.store/,pixelking.store,au|br|ca|gb|mx|sa|tr|us,free,5,2026-12-11
+6802933822,일랜시아 모바일,"Game Duo Co.,Ltd.",https://gameduo.net,gameduo.net,kr,free|grossing,5,2026-12-11
+1606549505,Royal Kingdom,Dream Games,https://www.dreamgames.com,dreamgames.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,6,2026-12-11
+638689075,Township,Playrix,https://www.playrix.com/township/index.html,playrix.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,6,2026-12-11
+1287282214,Call of Duty®: Mobile,"Activision Publishing, Inc.",http://www.activision.com,activision.com,au|br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,free|grossing,6,2026-12-11
+529479190,Clash of Clans,Supercell,https://help.supercellsupport.com/clash-of-clans/en/,help.supercellsupport.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,6,2026-12-11
+6499209744,Magic Sort!,Grand Games A.Ş.,https://grand.gs/,grand.gs,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|us,free|grossing,6,2026-12-11
+1053012308,Clash Royale,Supercell,https://help.supercellsupport.com/clash-royale/en/,help.supercellsupport.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,6,2026-12-11
+6468921495,Vita Mahjong,Vita Studio,https://www.vitastudio.ai,vitastudio.ai,au|br|ca|de|es|fr|gb|it|jp|kr|mx|tr|us,free,6,2026-12-11
 6444520814,モンスターハンターアウトランダーズ,Level Infinite,,,jp,free|grossing,6,2026-12-11
 6817607411,LINE どうぶつ界隈：放置でポイ活,LINE Corporation,https://line.me/ja/?game#allProduct,line.me,jp,free,6,2026-12-11
-6739554056,Kingshot,Century Games Pte. Ltd.,,,br|de|gb|jp|us,free|grossing,7,2026-12-11
-1330123889,PUBG MOBILE,Tencent Mobile International Limited,,,br|de|gb|us,free|grossing,7,2026-12-11
-6812166638,Sort Streak: Color Puzzle,Oakever Games,https://oakevergames.com/,oakevergames.com,br|gb|jp|us,free,7,2026-12-11
-6468921495,Vita Mahjong,Vita Studio,https://www.vitastudio.ai,vitastudio.ai,br|de|gb|jp|us,free,7,2026-12-11
-638689075,Township,Playrix,https://www.playrix.com/township/index.html,playrix.com,br|de|gb|jp|us,free|grossing,8,2026-12-11
-1105855019,Gardenscapes,Playrix,https://www.playrix.com/gardenscapes/index.html,playrix.com,br|de|gb|jp|us,free|grossing,8,2026-12-11
-6471045672,Tasty Travels: Merge Game,Century Games Pte. Ltd.,https://www.centurygames.com/,centurygames.com,br|de|gb|jp|us,free|grossing,8,2026-12-11
+1198143062,Ludo STAR,Gameberry Labs,http://gameberrylabs.com/,gameberrylabs.com,au|gb|sa,free|grossing,6,2026-12-11
+1580601028,Everyday Puzzles: Mini Games,Fanatee,http://fanatee.com,fanatee.com,br|ca|de|fr|it,free,6,2026-12-11
+6795797684,햄도쿠: 햄스터 스도쿠 두뇌 퍼즐,MOBIRIX,https://www.mobirix.com,mobirix.com,kr,free,6,2026-12-11
+1094930513,EA SPORTS FC Soccer Mobile 27,Electronic Arts,http://www.ea.com/iphone,ea.com,br|ca|de|es|fr|gb|it|mx|sa|tr|us,free|grossing,7,2026-12-11
+6812166638,Sort Streak: Color Puzzle,Oakever Games,https://oakevergames.com/,oakevergames.com,au|br|ca|es|fr|gb|it|jp|mx|sa|us,free,7,2026-12-11
+6824876279,"타인의 폰 - 방탈출 추리 게임, 범인 찾기",Beomjin In,https://phonemystery.com/,phonemystery.com,kr,free,7,2026-12-11
+6838123861,Galeri Simülatörü,ArcByte Interactive,https://arcbyte.io,arcbyte.io,tr,free,7,2026-12-11
+537025426,كملنا - Kammelna,Remal Information Technology Co.,https://www.kammelna.com,kammelna.com,sa,free|grossing,7,2026-12-11
+6835616314,Skate-It!,Roman Shkredov,,,es,free,7,2026-12-11
+1094591345,Pokémon GO,"Scopely Explore, Inc.",https://pokemongo.com/,pokemongo.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|us,free|grossing,8,2026-12-11
+1358222641,DRAGON BALL LEGENDS,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/english/,bandainamcoent.co.jp,au|ca|de|es|fr|gb|it|mx|us,grossing,8,2026-12-11
+6471045672,Tasty Travels: Merge Game,Century Games Pte. Ltd.,https://www.centurygames.com/,centurygames.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,8,2026-12-11
+1617391485,Block Blast！,Hungry Studio,https://www.hungrystudio.com/,hungrystudio.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,8,2026-12-11
+6755455500,Hollywood Merge,VoyagerOne,,,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,8,2026-12-11
 940320341,プロ野球スピリッツＡ,KONAMI,https://www.konami.com/games/prospi_a/,konami.com,jp,grossing,8,2026-12-11
 6817602869,脱出ゲーム オアシス,Jammsworks Inc.,https://jammsworks.com,jammsworks.com,jp,free,8,2026-12-11
-6475757306,Disney Solitaire,SuperPlay,https://www.superplay.co,superplay.co,br|de|gb|jp|us,free|grossing,9,2026-12-11
-6483539426,Fortnite,Epic Games Inc.,https://www.fortnite.com/,fortnite.com,br|de|gb|jp|us,free|grossing,9,2026-12-11
-512939461,Subway Surfers,Sybo Games ApS,https://sybogames.com/,sybogames.com,br|de|gb|us,free,9,2026-12-11
-6758292278,Silver Palace,ELEMENTA GAMES PTE. LTD.,https://silverpalace.elementagames.com/en-us/home,silverpalace.elementagames.com,jp|us,free,9,2026-12-11
-1098157959,Evony,TOP GAMES INC.,https://topgamesinc.com,topgamesinc.com,br|de|gb|jp|us,grossing,10,2026-12-11
-1094591345,Pokémon GO,"Scopely Explore, Inc.",https://pokemongo.com/,pokemongo.com,br|de|gb|jp|us,free|grossing,10,2026-12-11
-664575829,Fishdom,Playrix,https://www.playrix.com/fishdom/index.html,playrix.com,br|de|gb|jp|us,grossing,10,2026-12-11
-6760530627,Mahjong Clash: Win Real Cash,Aviagames Inc.,,,gb|us,free,10,2026-12-11
-543186831,8 Ball Pool™,Miniclip.com,https://www.miniclip.com/,miniclip.com,br|de|gb|us,free|grossing,10,2026-12-11
-1617391485,Block Blast！,Hungry Studio,https://www.hungrystudio.com/,hungrystudio.com,br|de|gb|jp|us,free,11,2026-12-11
-6747492600,Mahjong Blast,Nebula Studio,https://www.hurelax.com,hurelax.com,de|gb|jp|us,free,11,2026-12-11
+1458848044,컴투스프로야구V26,Com2uS Corp.,https://www.com2us.com,com2us.com,kr,grossing,8,2026-12-11
+6470972816,TopTop Lite(توب توب KSA),COMPANY TOP INFORMATION TECHNOLOGY,https://www.toptop.net/,toptop.net,sa,grossing,8,2026-12-11
+6475757306,Disney Solitaire,SuperPlay,https://www.superplay.co,superplay.co,au|br|ca|de|es|fr|gb|it|jp|kr|mx|us,free|grossing,9,2026-12-11
+6504332779,Color Block Jam,Rollic Games,http://rollicgames.com/,rollicgames.com,au|br|ca|de|fr|gb|it|mx|sa|tr|us,free|grossing,9,2026-12-11
+1354260888,Rise of Kingdoms,Lilith Games,https://rok.lilith.com/en,rok.lilith.com,au|br|ca|de|es|fr|gb|it|mx|sa|tr|us,grossing,9,2026-12-11
+512939461,Subway Surfers,Sybo Games ApS,https://sybogames.com/,sybogames.com,au|br|ca|de|es|fr|gb|it|mx|sa|tr|us,free,9,2026-12-11
+6758292278,Silver Palace,ELEMENTA GAMES PTE. LTD.,https://silverpalace.elementagames.com/en-us/home,silverpalace.elementagames.com,au|ca|jp|kr|us,free,9,2026-12-11
+6758293735,불사용사 키우기 : 신규 서버 오픈!,SUPERBOX. Inc,https://superboxgo.com,superboxgo.com,kr,free,9,2026-12-11
+1098157959,Evony,TOP GAMES INC.,https://topgamesinc.com,topgamesinc.com,au|br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,grossing,10,2026-12-11
+6503272652,Last Z: Survival Shooter,Omnilojo Pte Ltd,,,au|br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,grossing,10,2026-12-11
+664575829,Fishdom,Playrix,https://www.playrix.com/fishdom/index.html,playrix.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,grossing,10,2026-12-11
+1123582513,Cashman Casino Slots Games,Product Madness,http://www.productmadness.com,productmadness.com,au|ca|us,grossing,10,2026-12-11
+6762268182,Z Route: Redemption,"BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",https://gsupport.zrrglobal.com/home?package=com.zroute.global.ios,gsupport.zrrglobal.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|tr|us,free|grossing,10,2026-12-11
+6760530627,Mahjong Clash: Win Real Cash,Aviagames Inc.,,,ca|gb|us,free,10,2026-12-11
+543186831,8 Ball Pool™,Miniclip.com,https://www.miniclip.com/,miniclip.com,au|br|ca|de|es|gb|it|mx|sa|tr|us,free|grossing,10,2026-12-11
+1195621598,Homescapes: Cafe Makeover,Playrix,https://www.playrix.com/homescapes/index.html,playrix.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,grossing,11,2026-12-11
+6759763476,Bus Traffic Fever!,"GOODROID,Inc.",https://goodroid.co.jp/,goodroid.co.jp,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,11,2026-12-11
+6761893238,Top Force: Commander,Century Games Innovation Pte. Ltd.,https://www.centurygames.com/,centurygames.com,au|br|ca|de|es|fr|gb|it|kr|tr|us,free|grossing,11,2026-12-11
+6747492600,Mahjong Blast,Nebula Studio,https://www.hurelax.com,hurelax.com,au|ca|de|es|fr|gb|it|jp|us,free,11,2026-12-11
 547145938,にゃんこ大戦争,ponos corporation,https://battlecats.club/,battlecats.club,jp,free|grossing,11,2026-12-11
-6503272652,Last Z: Survival Shooter,Omnilojo Pte Ltd,,,br|de|gb|jp|us,grossing,12,2026-12-11
-1521236603,Travel Town - Merge Adventure,Moon Active,https://www.moonactive.com,moonactive.com,br|de|gb|us,free|grossing,12,2026-12-11
-6786206777,Cube Smash - Puzzle Game,Combo Games,https://combo-games.net/,combo-games.net,de|gb|jp|us,free|grossing,12,2026-12-11
-1585915174,GODDESS OF VICTORY: NIKKE,Level Infinite,https://nikke-en.com,nikke-en.com,jp|us,grossing,12,2026-12-11
+1389111413,Hole.io,Voodoo,https://www.voodoo.io/,voodoo.io,au|br|de|es|fr|it|kr|mx|sa|tr,free,11,2026-12-11
+6801142019,Esnaf Simulator: Trade Tycoon,LONCA GAMES,https://esnafsimulator.com/en,esnafsimulator.com,tr,free,11,2026-12-11
+1419536376,Yalla Ludo - Ludo&Jackaroo,Yalla Technology FZ-LLC,https://www.yallaludo.com/,yallaludo.com,sa,free|grossing,11,2026-12-11
+1521236603,Travel Town - Merge Adventure,Moon Active,https://www.moonactive.com,moonactive.com,au|br|ca|de|es|fr|gb|it|kr|mx|sa|tr|us,free|grossing,12,2026-12-11
+6786206777,Cube Smash - Puzzle Game,Combo Games,https://combo-games.net/,combo-games.net,au|ca|de|es|fr|gb|it|jp|kr|tr|us,free|grossing,12,2026-12-11
+1585915174,GODDESS OF VICTORY: NIKKE,Level Infinite,https://nikke-en.com,nikke-en.com,jp|kr|us,grossing,12,2026-12-11
 6765637031,ラグナロク：アドベンチャーズ,"GungHo Online Entertainment, Inc.",,,jp,free|grossing,12,2026-12-11
-1176027022,Toon Blast,Peak Games,https://peak.com,peak.com,br|de|gb|jp|us,free|grossing,13,2026-12-11
-1053012308,Clash Royale,Supercell,https://help.supercellsupport.com/clash-royale/en/,help.supercellsupport.com,br|de|gb|jp|us,free|grossing,13,2026-12-11
-6818054527,Slice Away! - Physics Puzzle,Pickcel Games,https://pickcelgames.com/,pickcelgames.com,de|gb|jp|us,free,13,2026-12-11
-1443446174,Magic Tiles 3™: Piano Game,Amanotes Pte. Ltd.,https://www.amanotes.com/,amanotes.com,br|de|gb|jp|us,free,13,2026-12-11
+1480616748,전략적 팀 전투: 리그 오브 레전드 전략 게임,Riot Games,https://teamfighttactics.leagueoflegends.com,teamfighttactics.leagueoflegends.com,kr,free|grossing,12,2026-12-11
+6802965838,마이 시크 몰,Luminora Interactive Group Limited,https://www.mychicmallglobal.com/kor/home,mychicmallglobal.com,kr,free|grossing,12,2026-12-11
+1176027022,Toon Blast,Peak Games,https://peak.com,peak.com,au|br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,free|grossing,13,2026-12-11
+6783815362,Word Tiles - Relaxing Puzzle,Agave Games,http://agave.games,agave.games,au|ca|de|es|fr|gb|it|tr|us,free,13,2026-12-11
+6818054527,Slice Away! - Physics Puzzle,Pickcel Games,https://pickcelgames.com/,pickcelgames.com,au|ca|de|es|fr|gb|it|jp|kr|mx|tr|us,free,13,2026-12-11
+1443446174,Magic Tiles 3™: Piano Game,Amanotes Pte. Ltd.,https://www.amanotes.com/,amanotes.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,13,2026-12-11
 1358232022,ドラゴンボール レジェンズ,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/,bandainamcoent.co.jp,jp,grossing,13,2026-12-11
 6761871323,クイズアクションRPG ウィズジェネレーション,"COLOPL, Inc.",https://wiz-generation.com/,wiz-generation.com,jp,free,13,2026-12-11
-6783815362,Word Tiles - Relaxing Puzzle,Agave Games,http://agave.games,agave.games,de|gb|us,free,14,2026-12-11
-6778744843,Golazo: Football Game,Variko Inc,https://golazoapp.io,golazoapp.io,de|gb,free,14,2026-12-11
+6778744843,Golazo: Football Game,Variko Inc,https://golazoapp.io,golazoapp.io,au|ca|de|gb,free,13,2026-12-11
+6748342498,TopTop : Jeux & Chat,MX INNOVATION PTE. LTD.,,,fr|it|mx,free|grossing,13,2026-12-11
+6503702666,협타디: 협동 타워 디펜스,SuperMagic,http://www.supermagic.io,supermagic.io,kr,free|grossing,13,2026-12-11
+6793924927,Rotate Rings,Nebula Studio,https://www.hurelax.com,hurelax.com,au|br|ca|de|fr|gb|jp|kr|mx|sa|tr|us,free,14,2026-12-11
 6756994116,イナズマイレブン クロス | 超次元サッカーシミュレーション,Level-5 Inc.,https://www.inazuma-cross.jp,inazuma-cross.jp,jp,grossing,14,2026-12-11
+1366526331,PUBG MOBILE - 世界一のバトルロイヤル！,KRAFTON Inc,https://battlegroundsmobile.kr/,battlegroundsmobile.kr,jp|kr,free|grossing,14,2026-12-11
 6838053410,Manda Busca: Kite Fighting,Gabriel Mendes da Silva,,,br,free,14,2026-12-11
-506627515,Hay Day,Supercell,https://help.supercellsupport.com/hay-day/en/,help.supercellsupport.com,br|de|gb|us,free|grossing,15,2026-12-11
+1461692005,تربيعة بلوت,Sawa Game,http://tarbi3ahbaloot.com,tarbi3ahbaloot.com,sa,grossing,14,2026-12-11
+6815768212,أربعة - بلوت,mohammed albareai,https://arbaa-baloot.com,arbaa-baloot.com,sa,free,14,2026-12-11
+506627515,Hay Day,Supercell,https://help.supercellsupport.com/hay-day/en/,help.supercellsupport.com,au|br|ca|de|es|fr|gb|it|mx|sa|tr|us,free|grossing,15,2026-12-11
+785537179,Heart of Vegas - Casino Slots,Product Madness,http://www.productmadness.com,productmadness.com,au|us,grossing,15,2026-12-11
+6825053673,Coin Bounce!,Mobsmile Games,https://mobsmilegames.com/,mobsmilegames.com,au|ca|de|es|fr|gb|it|jp|kr|mx|us,free,15,2026-12-11
 6692611665,SDガンダム ジージェネレーション エターナル,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/,bandainamcoent.co.jp,jp,grossing,15,2026-12-11
-6796547048,Cutie Sort - ねこソート かわいい色分けゲーム,Ladaneta Games,https://ladaneta.com,ladaneta.com,br|jp,free,15,2026-12-11
-1358222641,DRAGON BALL LEGENDS,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/english/,bandainamcoent.co.jp,de|gb|us,grossing,16,2026-12-11
-6448786147,Last War:Survival,FUNFLY PTE. LTD.,,,br|de|gb|jp|us,grossing,16,2026-12-11
-6760377931,Mahjong Rumble: Win Real Cash,Aviagames Inc.,https://www.aviagames.com,aviagames.com,gb|us,free,16,2026-12-11
-1229016807,Brawl Stars,Supercell,https://help.supercellsupport.com/brawl-stars/en/,help.supercellsupport.com,br|de|jp,free|grossing,16,2026-12-11
-1621483628,HITSTER,Koninklijke Jumbo B.V,https://hitstergame.com/en-us/,hitstergame.com,de,free,16,2026-12-11
+1229016807,ブロスタ,Supercell,https://help.supercellsupport.com/brawl-stars/en/,help.supercellsupport.com,br|ca|de|es|fr|it|jp|kr|mx|sa|tr,free|grossing,15,2026-12-11
+6796547048,Cutie Sort - ねこソート かわいい色分けゲーム,Ladaneta Games,https://ladaneta.com,ladaneta.com,au|br|ca|es|jp|kr|mx,free,15,2026-12-11
+1211118856,Parchisi STAR,Gameberry Labs,http://gameberrylabs.com,gameberrylabs.com,es|mx,free|grossing,15,2026-12-11
+6747033069,Shoot & Hide,Crazy Labs,https://www.crazylabs.com,crazylabs.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,16,2026-12-11
+6760377931,Mahjong Rumble: Win Real Cash,Aviagames Inc.,https://www.aviagames.com,aviagames.com,au|ca|gb|us,free,16,2026-12-11
 1551798277,呪術廻戦 ファントムパレード,Sumzap Inc.,https://jujutsuphanpara.jp/,jujutsuphanpara.jp,jp,grossing,16,2026-12-11
-6449094229,Match Factory!,Peak Games,https://peak.com,peak.com,br|de|gb|us,free|grossing,17,2026-12-11
-1195621598,Homescapes: Cafe Makeover,Playrix,https://www.playrix.com/homescapes/index.html,playrix.com,br|de|gb|jp|us,grossing,17,2026-12-11
-6755183085,Yarn Loop: Knit Puzzle,Combo Games,https://combo-games.net/,combo-games.net,de|gb|us,free|grossing,17,2026-12-11
-6742809194,Warline: Sniper Squad,Powerfantasy,https://warline.powerfantasygames.com/,warline.powerfantasygames.com,de|gb|jp|us,free,17,2026-12-11
+1621483628,HITSTER,Koninklijke Jumbo B.V,https://hitstergame.com/en-us/,hitstergame.com,de,free,16,2026-12-11
+1222993561,"FDJ® Officiel: Jeux, Résultats",La Française des jeux,https://www.fdj.fr,fdj.fr,fr,free,16,2026-12-11
+6758975161,도깨비의세계,Kakao Games Corp.,https://dokkaebi.kakaogames.com/,dokkaebi.kakaogames.com,kr,grossing,16,2026-12-11
+1462911602,Dream League Soccer 2027,First Touch Games Ltd.,http://www.ftgames.com,ftgames.com,br|es|it|mx|sa|tr,free|grossing,16,2026-12-11
+6449094229,Match Factory!,Peak Games,https://peak.com,peak.com,au|br|ca|de|es|fr|gb|it|mx|us,free|grossing,17,2026-12-11
+6755183085,Yarn Loop: Knit Puzzle,Combo Games,https://combo-games.net/,combo-games.net,au|ca|de|es|fr|gb|it|kr|us,free|grossing,17,2026-12-11
+6742809194,Warline: Sniper Squad,Powerfantasy,https://warline.powerfantasygames.com/,warline.powerfantasygames.com,au|ca|de|es|fr|gb|it|jp|sa|tr|us,free|grossing,17,2026-12-11
 6761741781,僕のヒーローアカデミア ULTRA RUMBLE モバイル,Bandai Namco Entertainment Inc.,https://mhaur.bn-ent.net/mobile/jp/,mhaur.bn-ent.net,jp,free,17,2026-12-11
-6756058501,Jelly Busters: Puzzle Game,Moon Active,http://www.moonactive.com,moonactive.com,de|gb|us,free|grossing,18,2026-12-11
-6767834940,Top Lords,GAME SPARK PTE. LTD.,,,br|de|gb|jp|us,free|grossing,18,2026-12-11
-6825053673,Coin Bounce!,Mobsmile Games,https://mobsmilegames.com/,mobsmilegames.com,de|gb|jp|us,free,18,2026-12-11
-6812733413,Last Combat: Z Shooter,PIXEL KING PTE. LTD.,https://pixelking.store/,pixelking.store,br|gb|us,free,18,2026-12-11
-1484468651,Dice Dreams™,SuperPlay,https://www.superplay.co,superplay.co,de|gb|us,free|grossing,19,2026-12-11
-6747033069,Shoot & Hide,Crazy Labs,https://www.crazylabs.com,crazylabs.com,br|de|gb|jp|us,free,19,2026-12-11
-1351168404,Among Us!,InnerSloth LLC,http://www.innersloth.com/gameAmongUs.html,innersloth.com,br|de|gb|jp|us,free,19,2026-12-11
+6448104157,Offline Games - No Wifi Games,Moreno Maio,https://www.jindoblu.com/,jindoblu.com,au|br|ca|de|es|fr|gb|it|kr|mx,free,17,2026-12-11
+898986747,좀비고등학교,AWESOMEPIECE,http://awesomepiece.com/zh.html,awesomepiece.com,kr,free|grossing,17,2026-12-11
+1544887147,101 Okey Yalla - Canlı & Sesli,Yalla Technology FZ-LLC,https://www.yallaokey101.com/,yallaokey101.com,tr,free|grossing,17,2026-12-11
+6745692355,Connect Master - Match Puzzle,ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI,https://rooftopgames.com.tr/,rooftopgames.com.tr,tr,free,17,2026-12-11
+6755691822,Hajwala Corsa 2,Nojom Najd Company For Information Technology,https://njdstudio.net/app-ads.txt,njdstudio.net,sa,free,17,2026-12-11
+6756058501,Jelly Busters: Puzzle Game,Moon Active,http://www.moonactive.com,moonactive.com,au|ca|de|fr|gb|it|tr|us,free|grossing,18,2026-12-11
+6753862216,Foodstars: Merge & Cook,Happibits,http://game.happibits.com/,game.happibits.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,18,2026-12-11
+479516143,Minecraft: jogue com amigos!,Mojang,,,br|mx|tr,grossing,18,2026-12-11
+6636489010,Jackaroo King - Original,WEJOY PTE. LTD.,https://www.facebook.com/jackaroo.online,,sa,free|grossing,18,2026-12-11
+1484468651,Dice Dreams™,SuperPlay,https://www.superplay.co,superplay.co,au|ca|de|es|fr|gb|it|sa|us,free|grossing,19,2026-12-11
+6443755785,Seaside Escape®: Merge & Story,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,grossing,19,2026-12-11
+1351168404,Among Us!,InnerSloth LLC,http://www.innersloth.com/gameAmongUs.html,innersloth.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free,19,2026-12-11
 6762111285,ホロライブ麻雀 -ホロじゃん-,Aiming Inc.,https://www.holo-jong.com/,holo-jong.com,jp,free|grossing,19,2026-12-11
-479516143,Minecraft: jogue com amigos!,Mojang,,,br,grossing,19,2026-12-11
-1287282214,Call of Duty®: Mobile,"Activision Publishing, Inc.",http://www.activision.com,activision.com,br|de|gb|jp|us,free|grossing,20,2026-12-11
+1480616990,League of Legends: Wild Rift,Riot Games,https://wildrift.leagueoflegends.com/,wildrift.leagueoflegends.com,br|es|fr|kr|mx|tr,grossing,19,2026-12-11
+6840864413,Sevilla: El Juego,ALFREDO NARVAEZ VAZQUEZ,,,es,free,19,2026-12-11
+6820968108,Hexa Word!,Agave Plus,https://agaveplus.games,agaveplus.games,au|ca|gb|us,free,20,2026-12-11
+6748084174,Smash Fest!,Flow Games Bilisim Yazilim ve Pazarlama Anonim Sirketi,https://www.flowgames.net/,flowgames.net,au|br|ca|de|es|fr|gb|it|jp|mx|tr|us,free,20,2026-12-11
+6446197181,Glow Fashion Idol,Crazy Labs,https://www.crazylabs.com,crazylabs.com,au|br|ca|de|es|fr|gb|it|mx|us,free|grossing,20,2026-12-11
 1322310031,ONE PIECE バウンティラッシュ - アクションゲーム,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/,bandainamcoent.co.jp,jp,grossing,20,2026-12-11
-6759081967,Jewel Coloring,Ta Ta Game Technology Limited,http://tatagame.ltd,tatagame.ltd,jp,free,20,2026-12-11
+6759081967,Jewel Coloring,Ta Ta Game Technology Limited,http://tatagame.ltd,tatagame.ltd,au|jp|kr|mx,free,20,2026-12-11
+6743212841,Betty Casino: Real Money Slots,Betty.ca,,,ca,free,20,2026-12-11
 6840803471,Pipa Combate 4: Jogo de Pipa,Rafael Mayworn,https://pipacombate.com/,pipacombate.com,br,free,20,2026-12-11
-6779167923,Colony Flow!,ABI GLOBAL LTD.,https://abigames.com.vn/,abigames.com.vn,br|de|gb|jp|us,free|grossing,21,2026-12-11
-1484442152,Merge Mansion: Mystery Story,Metacore Games Oy,https://mergemansion.com/,mergemansion.com,br|de|gb|jp|us,grossing,21,2026-12-11
-1094930513,EA SPORTS FC Soccer Mobile 27,Electronic Arts,http://www.ea.com/iphone,ea.com,br|de|gb|us,free|grossing,21,2026-12-11
-6745761596,Coin Master - Board Adventure,Moon Active,http://www.moonactive.com,moonactive.com,br|de|gb|us,free|grossing,21,2026-12-11
-6802383216,Parking Loop,Loop Games Oyun Teknolojileri Anonim Sirketi,http://loopgames.net,loopgames.net,br|de|gb|us,free,21,2026-12-11
-1347780764,Identity V,NetEase Games,https://www.identityvgame.com/jp/,identityvgame.com,jp,grossing,21,2026-12-11
-6753862216,Foodstars: Merge & Cook,Happibits,http://game.happibits.com/,game.happibits.com,br|de|gb|jp|us,free|grossing,22,2026-12-11
-6766297786,Merge Bubbles - Word Game,Cheer Games,https://cheer.gs,cheer.gs,de|gb|jp|us,free,22,2026-12-11
-6757722046,Butcher Hero: Monster Idle RPG,MULTICAST GAMES LIMITED,https://multicastgames.com/,multicastgames.com,br|de|gb|jp|us,grossing,23,2026-12-11
+6443823893,سوا بلاي,Alef Innovation Network FZ-LLC,,,sa,free|grossing,20,2026-12-11
+6477413486,Level Devil - NOT A Troll Game,WebVentures B.V.,https://webventures.vc/,webventures.vc,sa,free,20,2026-12-11
+6779167923,Colony Flow!,ABI GLOBAL LTD.,https://abigames.com.vn/,abigames.com.vn,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,free|grossing,21,2026-12-11
+1484442152,Merge Mansion: Mystery Story,Metacore Games Oy,https://mergemansion.com/,mergemansion.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,grossing,21,2026-12-11
+6752886832,Hotel Legacy: Merge Game,Century Games Innovation Pte. Ltd.,https://www.centurygames.com,centurygames.com,au|br|ca|de|es|fr|gb|it|kr|mx|sa|tr|us,free|grossing,21,2026-12-11
+6745761596,Coin Master - Board Adventure,Moon Active,http://www.moonactive.com,moonactive.com,au|br|ca|de|es|fr|gb|it|us,free|grossing,21,2026-12-11
+6802383216,Parking Loop,Loop Games Oyun Teknolojileri Anonim Sirketi,http://loopgames.net,loopgames.net,au|br|ca|de|es|fr|gb|it|mx|sa|us,free,21,2026-12-11
+1347780764,Identity V,NetEase Games,https://www.identityvgame.com/jp/,identityvgame.com,jp|kr,grossing,21,2026-12-11
+6814395879,Wool Connect：毛糸パズルゲーム,"Arcloom., Ltd.",https://arcloom.com/,arcloom.com,jp|kr,free,21,2026-12-11
+6761043541,Last Beacon: Survival,YG Technology FZ-LLC,https://www.lastbeacon.net,lastbeacon.net,br|de|fr|gb|it|sa,free|grossing,21,2026-12-11
+6504122823,Epic Plane Evolution,Voodoo,http://www.voodoo.io,voodoo.io,au|de|es|fr|gb|it|sa|tr,free,21,2026-12-11
+6802597830,Amochiroom Puzzle - Room Sort,红霞 李,https://app-d.claywings.com.ai/claywings/,app-d.claywings.com.ai,au|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,free,22,2026-12-11
+6766297786,Merge Bubbles - Word Game,Cheer Games,https://cheer.gs,cheer.gs,au|ca|de|es|fr|gb|jp|us,free,22,2026-12-11
+737698958,Belote.com - Belote & Coinche,GameDuell GmbH,http://www.belote.com,belote.com,fr,grossing,22,2026-12-11
+6776891493,드래곤 나이트 키우기,"Ryong Game Co., Ltd",https://ryonggame.blogspot.com/,ryonggame.blogspot.com,kr,free|grossing,22,2026-12-11
+768106105,Caliente Casino,TECNOLOGIA EN ENTRETENIMIENTO CALIPLAY SAPI DE CV,https://www.caliente.mx/,caliente.mx,mx,free,22,2026-12-11
+6757722046,Butcher Hero: Monster Idle RPG,MULTICAST GAMES LIMITED,https://multicastgames.com/,multicastgames.com,au|br|ca|de|es|fr|gb|it|jp|kr|mx|sa|tr|us,grossing,23,2026-12-11
+6833767677,Happy Tidy Room!,Superboost Soft Limited,https://www.superboost.info,superboost.info,br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,free,23,2026-12-11
 888615473,LINE ポコポコ：3マッチパズルゲーム,LINE Corporation,https://line.me/ja/?game#allProduct,line.me,jp,grossing,23,2026-12-11
-6759763476,Bus Traffic Fever!,"GOODROID,Inc.",https://goodroid.co.jp/,goodroid.co.jp,br|de|gb|jp|us,free|grossing,24,2026-12-11
-6820968108,Hexa Word!,Agave Plus,https://agaveplus.games,agaveplus.games,gb|us,free,24,2026-12-11
-1423046460,Paper.io 2,Voodoo,https://www.voodoo.io,voodoo.io,br|de|gb|us,free,24,2026-12-11
-1480616990,League of Legends: Wild Rift,Riot Games,https://wildrift.leagueoflegends.com/,wildrift.leagueoflegends.com,br,grossing,24,2026-12-11
-1541153375,Stumble Guys,"Scopely, Inc.",https://www.scopely.com/,scopely.com,br,free,24,2026-12-11
-6751056652,Pixel Flow!,Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi,https://www.loomgames.com/,loomgames.com,br|de|gb|us,free|grossing,25,2026-12-11
-6761419783,Word Jam - Screw Puzzle,Zego Global Pte Ltd,https://ikameglobal.com/,ikameglobal.com,gb|us,free,25,2026-12-11
+6499562253,드래곤빌리지3 X 리센느,Highbrow,https://www.highbrow.com/dragonvillage3,highbrow.com,kr,grossing,23,2026-12-11
+6736192790,Afun.MX - Casino Slots 777,KODEMAX GLOBAL,,,mx,free,23,2026-12-11
+6787443044,Engine Sim - Sound Simulator,Sena Takasawa,https://takasawadynamics.com/apps/enjine-sim,takasawadynamics.com,sa,free,23,2026-12-11
+6757350661,ポリスチーフ,VoyagerOne,,,au|br|ca|de|fr|gb|it|jp|kr|sa|tr,free|grossing,24,2026-12-11
+6504389641,제우스: 오만의 신,Com2uS Corp.,https://www.com2us.com,com2us.com,kr,grossing,24,2026-12-11
+1541153375,Stumble Guys,"Scopely, Inc.",https://www.scopely.com/,scopely.com,br|es|mx,free,24,2026-12-11
+6816848328,Build Mogul:Real Estate Tycoon,EMRECAN YARDIMCI,https://www.web-tasarimcim.com,web-tasarimcim.com,tr,free|grossing,24,2026-12-11
+1486192343,Barra Alsalfah: Imposter Game,Abdulrahman Alshimemeri,http://tableknightgames.com/%d8%a8%d8%b1%d8%a7-%d8%a7%d9%84%d8%b3%d8%a7%d9%84%d9%81%d8%a9/,tableknightgames.com,sa,free,24,2026-12-11
+6751056652,Pixel Flow!,Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi,https://www.loomgames.com/,loomgames.com,au|br|ca|de|es|fr|gb|mx|sa|us,free|grossing,25,2026-12-11
+6761419783,Word Jam - Screw Puzzle,Zego Global Pte Ltd,https://ikameglobal.com/,ikameglobal.com,au|ca|gb|it|us,free,25,2026-12-11
+1562817072,Mob Control,Voodoo,https://www.voodoo.io/,voodoo.io,au|ca|de|es|fr|gb|it|mx|sa|tr|us,free,25,2026-12-11
+6761901736,미르의 전설2: 레볼루션,KODA DUCK GAMES COMPANY LIMITED,,,kr,grossing,25,2026-12-11
+1104692136,Cobra.io: Jogo de Cobra Online,Kooapps,https://www.kooapps.com,kooapps.com,br|sa,free,25,2026-12-11
+1274132545,Total Battle: War Strategy,Scorewarrior,,,au|br|ca|de|es|fr|gb|it|sa|tr|us,free|grossing,26,2026-12-11
 6755425214,Pocket Sort: Coin Merge Puzzle,SayGames LTD,https://say.games/,say.games,us,free,26,2026-12-11
-6755455500,Hollywood Merge,VoyagerOne,,,br|de|gb|jp|us,free|grossing,26,2026-12-11
-307569751,NYT Games: Wordle & Crossword,The New York Times Company,https://www.nytimes.com/crosswords/apps,nytimes.com,gb|us,free|grossing,27,2026-12-11
+6479595079,세븐나이츠 리버스,Netmarble Corporation,https://sena.netmarble.com/,sena.netmarble.com,kr,grossing,26,2026-12-11
+6743931265,Soho 101 Okey,PlayForAll Limited,,,tr,free|grossing,26,2026-12-11
+639191551,Dr. Driving,SUD Inc.,http://www.studioupdown.com/,studioupdown.com,sa,free,26,2026-12-11
+307569751,NYT Games: Wordle & Crossword,The New York Times Company,https://www.nytimes.com/crosswords/apps,nytimes.com,au|ca|gb|us,free|grossing,27,2026-12-11
+6748950306,Solitaire Associations Journey,Hitapps Games LTD,https://hitappsgames.com/,hitappsgames.com,au|br|ca|de|es|fr|gb|it|mx|tr|us,free|grossing,27,2026-12-11
 6608975929,Woodoku Blast: Block Puzzle,Tripledot Studios,https://www.tripledotstudios.com/,tripledotstudios.com,us,free,27,2026-12-11
-6756482832,Brain Puzzle 3: Crazy Mind,SmallStep Dev Team,https://www.smallstepinfo.com/,smallstepinfo.com,br|de|gb|us,free,27,2026-12-11
+6756482832,Brain Puzzle 3: Crazy Mind,SmallStep Dev Team,https://www.smallstepinfo.com/,smallstepinfo.com,au|br|ca|de|es|fr|gb|kr|mx|us,free,27,2026-12-11
 1312031248,荒野行動-スマホ版バトロワ,NetEase Games,https://www.knivesout.jp/official/,knivesout.jp,jp,grossing,27,2026-12-11
-739699649,Slotpark Casino Slots & Games,Funstage GmbH,http://www.slotpark.com/,slotpark.com,de|gb,grossing,28,2026-12-11
-1597760047,OneState RP: Rollenspiel,CHILLBASE LTD,https://chillbase.net/,chillbase.net,br|de,grossing,28,2026-12-11
+698255242,Geometry Dash Lite,RobTop Games AB,http://www.robtopgames.com,robtopgames.com,ca|de|es|fr|it|kr|mx,free,27,2026-12-11
+6789467258,탕탕에이스,Gorilla Games,http://www.survivor-ace.com,survivor-ace.com,kr,free|grossing,27,2026-12-11
+6738576262,틀린그림찾기 - 숨은 차이 발견,LONGSEA LINK LIMITED,https://longsealink.com,longsealink.com,kr,free,27,2026-12-11
+6812384218,Pigeon Online World,Rokogame,https://pigeononlineworld.com/,pigeononlineworld.com,tr,free|grossing,27,2026-12-11
+1494827866,جاكارو ،مداقش-Mdagsh®&Jackaroo,Enoch,http://www.mdagsh.com,mdagsh.com,sa,grossing,27,2026-12-11
+1484143447,Sporcle Party: Social Trivia,"Sporcle, Inc",https://www.sporcle.com/party/,sporcle.com,sa,free,27,2026-12-11
+6769314786,Food Hunt: Pixel Puzzle,FUNFINITY PTE. LTD,https://vnuteam.store,vnuteam.store,au|br|ca|de|es|fr|gb|it|jp|mx|sa|tr|us,free|grossing,28,2026-12-11
 1517980891,パズル&サバイバル,"BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",https://twitter.com/37games_pnsjp,,jp,grossing,28,2026-12-11
-1274132545,Total Battle: War Strategy,Scorewarrior,,,br|de|gb|us,free|grossing,29,2026-12-11
-6758326278,Amaze GO!™,Oakever Games,https://www.oakevergames.com,oakevergames.com,de|gb|us,free,29,2026-12-11
-6833767677,Happy Tidy Room!,Superboost Soft Limited,https://www.superboost.info,superboost.info,br|de|gb|jp|us,free,29,2026-12-11
-6756989323,Last Asylum: Plague,WISENESS GAME ONLINE INTERNATIONAL LTD,https://gsupport.globallap.com/home?package=com.phs.global.ios,gsupport.globallap.com,br|de|gb|us,free|grossing,30,2026-12-11
-6752886832,Hotel Legacy: Merge Game,Century Games Innovation Pte. Ltd.,https://www.centurygames.com,centurygames.com,br|de|gb|us,free|grossing,30,2026-12-11
+6836779550,Skyscraper: 摩天楼シミュレーター,SayGames LTD,https://say.games/,say.games,au|br|ca|de|es|fr|gb|it|jp|kr,free,28,2026-12-11
+739699649,Slotpark Casino Slots & Games,Funstage GmbH,http://www.slotpark.com/,slotpark.com,de|es|gb|it,grossing,28,2026-12-11
+1597760047,OneState RP: Rollenspiel,CHILLBASE LTD,https://chillbase.net/,chillbase.net,br|de|es|fr|it|mx|sa|tr,free|grossing,28,2026-12-11
+6470451283,Tarot Classique Multijoueur,GameDuell GmbH,https://www.tarot-classique.fr/,tarot-classique.fr,fr,grossing,28,2026-12-11
+1273957743,FC 온라인 M,NEXON Company,,,kr,grossing,28,2026-12-11
+6756989323,Last Asylum: Plague,WISENESS GAME ONLINE INTERNATIONAL LTD,https://gsupport.globallap.com/home?package=com.phs.global.ios,gsupport.globallap.com,au|br|ca|de|es|fr|gb|it|kr|mx|tr|us,free|grossing,29,2026-12-11
+6758326278,Amaze GO!™,Oakever Games,https://www.oakevergames.com,oakevergames.com,au|ca|de|fr|gb|us,free,29,2026-12-11
+1522699215,Love Island: The Game,Fusebox Games,https://www.fuseboxgames.com/games/,fuseboxgames.com,au,free|grossing,29,2026-12-11
+1160056295,Mobile Legends: Bang Bang,MOONTON,https://www.facebook.com/MobileLegendsGame,,au|br|mx|sa|tr,free|grossing,29,2026-12-11
+6449426416,Makeup Game - Fashion Makeover,Dreamland Games,https://dreamlandgames.co/,dreamlandgames.co,es|mx|sa,free,29,2026-12-11
+6762192889,Maze Out! - Tap Puzzle,Grand Games A.Ş.,https://grand.gs/,grand.gs,au|ca|de|es|fr|gb|it|mx|us,free|grossing,30,2026-12-11
 1529747588,どこでもパーティーゲーム「どこパ」：ワードウルフオンライン,Qdan Inc.,https://dokopa.com/,dokopa.com,jp,free,30,2026-12-11
-6762268182,Z Route: Redemption,"BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",https://gsupport.zrrglobal.com/home?package=com.zroute.global.ios,gsupport.zrrglobal.com,br|de|gb|jp|us,free|grossing,31,2026-12-11
-6741567125,Clash of Critters,Farlight Games,https://cc.farlightgames.com/,cc.farlightgames.com,br|de|gb|jp,free|grossing,31,2026-12-11
+6790010650,나 혼자만 상한가 : 회귀 인생게임,SEIZEMODE,https://up.seizemode.com/landing,up.seizemode.com,kr,free,30,2026-12-11
+1531842415,Super Bear Adventure,Earthkwak Games,https://superbearadventure.com,superbearadventure.com,tr,free,30,2026-12-11
+6618142292,Flambé®: Merge and Cook,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,au|br|ca|de|es|fr|gb|it|kr|mx|sa|tr|us,grossing,31,2026-12-11
+6479970832,Pokémon TCG Pocket,The Pokemon Company,https://tcgpocket.pokemon.com/,tcgpocket.pokemon.com,br|ca|de|es|fr|gb|it|jp|mx|us,free|grossing,31,2026-12-11
 6639605332,パラノイズ,ZigZaGame Inc.,https://zigzagame.com,zigzagame.com,jp,free|grossing,31,2026-12-11
-1243005112,Lightning Link Casino Slots,Product Madness,http://www.productmadness.com,productmadness.com,us,grossing,32,2026-12-11
-6503603603,Mystery Town: Merge Games,Cedar Games Studio,https://cedargamestudio.com/,cedargamestudio.com,br|de|gb|jp|us,grossing,32,2026-12-11
-1193508329,Sudoku.com - Number Games,Easybrain Ltd,https://easybrain.com,easybrain.com,de|gb|jp|us,free,32,2026-12-11
-1599719154,崩壊：スターレイル,COGNOSPHERE PTE. LTD.,https://hsr.hoyoverse.com/home,hsr.hoyoverse.com,jp,grossing,32,2026-12-11
-1462911602,Dream League Soccer 2027,First Touch Games Ltd.,http://www.ftgames.com,ftgames.com,br,free|grossing,33,2026-12-11
-6759788962,Lordrush,Century Games Innovation Pte. Ltd.,https://lordrush.centurygames.com/,lordrush.centurygames.com,br|de|gb|jp|us,free|grossing,34,2026-12-11
-6748397500,Arrows – Puzzle Escape,Lessmore GmbH,https://www.lessmore.games,lessmore.games,de|jp|us,free,34,2026-12-11
+6741567125,モンスターサバイバル,Farlight Games,https://cc.farlightgames.com/,cc.farlightgames.com,au|br|ca|de|fr|gb|jp|kr,free|grossing,31,2026-12-11
+6775941016,Tiny Ride,Crazy Labs,https://www.crazylabs.com,crazylabs.com,ca|de|es|fr|gb|it|sa,free,31,2026-12-11
+1637059453,Blood Strike x Tokyo Ghoul,NetEase Games,,,mx,grossing,31,2026-12-11
+870092728,Jawaker: Games & Friends,Jawaker,https://www.jawaker.com/,jawaker.com,sa,grossing,31,2026-12-11
+6503603603,Mystery Town: Merge Games,Cedar Games Studio,https://cedargamestudio.com/,cedargamestudio.com,au|br|ca|de|es|fr|gb|it|jp|kr|tr|us,free|grossing,32,2026-12-11
+1193508329,Sudoku.com - Number Games,Easybrain Ltd,https://easybrain.com,easybrain.com,au|ca|de|es|gb|it|jp|kr|mx|sa|tr|us,free,32,2026-12-11
+1599719154,崩壊：スターレイル,COGNOSPHERE PTE. LTD.,https://hsr.hoyoverse.com/home,hsr.hoyoverse.com,jp|kr,grossing,32,2026-12-11
+6780387121,波乱水世界,Hong Kong Just Game Technology Limited,,,jp|kr,free|grossing,32,2026-12-11
+6742410648,WhoLiked? – Wer hat’s geliket?,IRL Apps,https://join.wholiked.com,join.wholiked.com,de|fr,free,32,2026-12-11
+893677096,Plants vs. Zombies™,Electronic Arts,http://www.ea.com/iphone,ea.com,au|mx,free,32,2026-12-11
+6821798238,드래곤W: 금기의 마법,Efun Mobile Company Limited,,,kr,free,32,2026-12-11
+1461749632,Bus Simulator : Ultimate,Zuuks Games,https://www.zuuks.com,zuuks.com,tr,free,32,2026-12-11
+6664070499,FantaClasse,Andrea Izzi,,,it,free,32,2026-12-11
+6749889618,Whisper Castle: Merge & Story,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,fr|gb|tr,free|grossing,33,2026-12-11
+1311478292,Mighty Fu Casino: Pokies Slots,Product Madness,https://www.productmadness.com/private-policy/,productmadness.com,au,grossing,33,2026-12-11
+806077016,War Robots: Juego de Batallas,MYGAMES MENA FZ LLC,https://my.games/,my.games,mx,grossing,33,2026-12-11
+1269516792,Juegos de 2 3 4 Jugadores,Penji Games B.V.,http://234playergames.com,234playergames.com,mx|sa|tr,free,33,2026-12-11
+1475867504,TopTop: Games&Chat,MX INNOVATION PTE. LTD.,https://www.toptop.net/,toptop.net,sa|tr,grossing,33,2026-12-11
+1504434984,DOP: Draw One Part,SayGames LTD,https://say.games/,say.games,sa,free,33,2026-12-11
+6759788962,Lordrush,Century Games Innovation Pte. Ltd.,https://lordrush.centurygames.com/,lordrush.centurygames.com,au|br|ca|de|fr|gb|jp|sa|tr|us,free|grossing,34,2026-12-11
+6450834358,Sunday City: Life Simulator,Kefir,https://www.kefircyprus.com/,kefircyprus.com,au|br|ca|de|es|fr|gb|it|sa|tr|us,free|grossing,34,2026-12-11
+6748397500,Arrows – Puzzle Escape,Lessmore GmbH,https://www.lessmore.games,lessmore.games,au|ca|de|jp|kr|us,free,34,2026-12-11
 6838561498,EGINQUEST エギンクエスト,"SOVIE, K.K.",https://eginquest.com/,eginquest.com,jp,free,34,2026-12-11
-575980917,Jackpot Party - Casino Slots,"Phantom EFX, Inc.",http://www.jackpotparty.com,jackpotparty.com,us,grossing,35,2026-12-11
-6761757565,Colorever: Gem Art Puzzle,Oakever Games,https://oakevergames.com,oakevergames.com,us,free,35,2026-12-11
-6444043291,Domino Dreams™,SuperPlay,https://www.superplay.co,superplay.co,de|gb,grossing,35,2026-12-11
-1606356401,ゼンレスゾーンゼロ,COGNOSPHERE PTE. LTD.,https://zenless.hoyoverse.com/,zenless.hoyoverse.com,jp,grossing,35,2026-12-11
-6791946629,Nut Stack: Sort Puzzle,Nova Games Technology Limited,http://novagames.ltd,novagames.ltd,jp,free,35,2026-12-11
+6813002872,스텔라 나이츠: 픽셀 수집형 RPG,cookapps,http://www.cookapps.com,cookapps.com,kr,free|grossing,34,2026-12-11
+575980917,Jackpot Party - Casino Slots,"Phantom EFX, Inc.",http://www.jackpotparty.com,jackpotparty.com,ca|mx|us,grossing,35,2026-12-11
+6761757565,Colorever: Gem Art Puzzle,Oakever Games,https://oakevergames.com,oakevergames.com,au|ca|es|us,free,35,2026-12-11
+1606356401,ゼンレスゾーンゼロ,COGNOSPHERE PTE. LTD.,https://zenless.hoyoverse.com/,zenless.hoyoverse.com,jp|kr,grossing,35,2026-12-11
+6791946629,Nut Stack: Sort Puzzle,Nova Games Technology Limited,http://novagames.ltd,novagames.ltd,ca|jp,free,35,2026-12-11
+6444043291,Domino Dreams™,SuperPlay,https://www.superplay.co,superplay.co,de|es|fr|gb|it,grossing,35,2026-12-11
+6739124364,Top Tycoon: Coin Theme Empire,Topzest Games Limited,https://topzgames.com/,topzgames.com,br|de|es|fr|gb|it|sa|tr,free|grossing,35,2026-12-11
+6758414678,Trove - Rip Sports & TCG Packs,Trove Inc.​,,,fr,free,35,2026-12-11
+1128255542,리니지M(12),NC Corp.,https://lineagem.plaync.com/,lineagem.plaync.com,kr,grossing,35,2026-12-11
 6720754145,Picoboom Color Hunt & Impostor,Vanilla b.v.,https://picoboom.app,picoboom.app,br,free,35,2026-12-11
-6618142292,Flambé®: Merge and Cook,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,br|de|gb|us,grossing,36,2026-12-11
-1354260888,Rise of Kingdoms,Lilith Games,https://rok.lilith.com/en,rok.lilith.com,br|de|gb|us,grossing,36,2026-12-11
+1562848833,Taqtaqah طقطقة,Omelet Games,https://omeletgames.com,omeletgames.com,sa,free,35,2026-12-11
+529996768,Bingo Blitz™ - BINGO Games,"Playtika Santa Monica, LLC",http://www.bingoblitz.com,bingoblitz.com,au|ca|de|es|fr|gb|it|us,free|grossing,36,2026-12-11
 1268959718,七つの大罪 光と闇の交戦 : グラクロ,Netmarble Corporation,https://7taizai.netmarble.jp/,7taizai.netmarble.jp,jp,grossing,36,2026-12-11
 6741503079,Pokémon Champions,The Pokemon Company,https://www.pokemonchampions.jp/ja/,pokemonchampions.jp,jp,free,36,2026-12-11
-6758662578,Find The Cat 2 - Spot It!,Agave Games,https://agave.games,agave.games,gb|jp|us,free,37,2026-12-11
-6504122823,Epic Plane Evolution,Voodoo,http://www.voodoo.io,voodoo.io,de|gb,free,37,2026-12-11
+6444112366,Limbus Company,"Project Moon Co., Ltd.",,,kr,grossing,36,2026-12-11
+1015322991,Rummikub,Kinkajoo Ltd,http://rummikub.com,rummikub.com,kr,free,36,2026-12-11
+537912717,Ruleta: Roulettist,WISE WAVE CORPORATION LIMITED,https://www.roulettist.com,roulettist.com,es,grossing,36,2026-12-11
+6758662578,Find The Cat 2 - Spot It!,Agave Games,https://agave.games,agave.games,au|ca|es|fr|gb|it|jp|us,free,37,2026-12-11
 938506958,実況パワフルプロ野球,KONAMI,https://img.konami.com/pawa/app/,img.konami.com,jp,grossing,37,2026-12-11
-6670441558,Dark War:Survival,Omnilojo Pte Ltd,,,br|de|gb|us,grossing,38,2026-12-11
-6780195090,82-0.com,Vaulty Studios Inc.,https://alltimestudios.com,alltimestudios.com,us,free,38,2026-12-11
-6793924927,Rotate Rings,Nebula Studio,https://www.hurelax.com,hurelax.com,br|de|gb|jp|us,free,38,2026-12-11
-6448104157,Offline Games - No Wifi Games,Moreno Maio,https://www.jindoblu.com/,jindoblu.com,br|de|gb,free,38,2026-12-11
+6758984040,Frost Valley™: Merge & Story,Tuyoo Games (HK) Limited,https://tyyxhk.yooyoogame.com/,tyyxhk.yooyoogame.com,sa|tr,free,37,2026-12-11
+6670441558,Dark War:Survival,Omnilojo Pte Ltd,,,au|br|ca|de|es|fr|gb|it|mx|sa|tr|us,grossing,38,2026-12-11
+6780195090,82-0.com,Vaulty Studios Inc.,https://alltimestudios.com,alltimestudios.com,au|us,free,38,2026-12-11
 6757841977,三國志 戦棋版,Qookka Entertainment Limited,https://sangokushi-senkiban.qookkagames.jp/,sangokushi-senkiban.qookkagames.jp,jp,free|grossing,38,2026-12-11
-1123582513,Cashman Casino Slots Games,Product Madness,http://www.productmadness.com,productmadness.com,us,grossing,39,2026-12-11
-6738109752,Tiles Survive!,FunPlus International AG,https://funplus.com/,funplus.com,de|gb,grossing,39,2026-12-11
-6833645852,A Button,Heseri Games Inc,https://heseri.io,heseri.io,gb,free,39,2026-12-11
+6738109752,Tiles Survive!,FunPlus International AG,https://funplus.com/,funplus.com,ca|de|es|gb|kr|sa|tr,grossing,38,2026-12-11
+6782096197,Knock Out : Physics Puzzle,Combo Games,https://combo-games.net/,combo-games.net,es|fr|it,free,38,2026-12-11
+6762359394,소드 x 스태프: 전생슬 콜라보,Boltray Games,https://swordxstaffkr.boltray.com/,swordxstaffkr.boltray.com,kr,grossing,38,2026-12-11
 6771716739,バンドリ！アワーノーツ,Bushiroad Inc.,https://bang-dream-on.bushimo.jp/,bang-dream-on.bushimo.jp,jp,grossing,39,2026-12-11
 6578433768,LINE マジマジ：爽快魔法マージパズル,LINE Corporation,https://line.me/ja/?game#allProduct,line.me,jp,free,39,2026-12-11
-6473058122,Quem sou eu Charadas · Guessly,smak apps,,,br,free,39,2026-12-11
-6740043080,Screwdom,Zego Global Pte Ltd,https://zegostudio.com,zegostudio.com,br|de|gb|us,grossing,40,2026-12-11
+6833645852,A Button,Heseri Games Inc,https://heseri.io,heseri.io,gb,free,39,2026-12-11
+6473058122,Charades Guess Game · Guessly,smak apps,,,au|br|ca|mx,free|grossing,39,2026-12-11
+6803425108,Kuroko's Basketball™: SR,Quick Magic,https://kurokous.lmdgame.com,kurokous.lmdgame.com,es|fr,grossing,39,2026-12-11
+370339723,Texas Hold'em Poker : Pokerist,WISE WAVE CORPORATION LIMITED,http://pokerist.com,pokerist.com,br|es|fr|it|sa,grossing,39,2026-12-11
+6758372976,Runner Poker,주식회사 러너소프트,https://runnerpoker.com,runnerpoker.com,kr,grossing,39,2026-12-11
+6761799882,مزاين الابل - Camel Mazayen,DHARI ALENEZI,https://playmazayen.com,playmazayen.com,sa,free|grossing,39,2026-12-11
+6740043080,Screwdom,Zego Global Pte Ltd,https://zegostudio.com,zegostudio.com,au|br|ca|de|es|gb|mx|us,free|grossing,40,2026-12-11
 6746437378,Tang Luck: Casino Slots,SpinShift Limited,,,us,free,40,2026-12-11
 6737542739,Bus Rush: パーキングゲーム,Longwind Studio,https://www.longwind-games.com,longwind-games.com,jp,free,40,2026-12-11
-6450917563,Pizza Ready,"Supercent, Inc.",https://supercent.io/,supercent.io,br,free,40,2026-12-11
-6446197181,Glow Fashion Idol,Crazy Labs,https://www.crazylabs.com,crazylabs.com,br|de|gb|us,free,41,2026-12-11
+1465731199,2 Player Games : Offline games,Moreno Maio,https://www.jindoblu.com/,jindoblu.com,au|br|ca|de|es|fr|it,free,40,2026-12-11
+946882449,Undercover™ : Jeu entre amis,Nahnu FZC,https://www.yanstarstudio.com/fr/undercover-game,yanstarstudio.com,fr,free,40,2026-12-11
+1471942989,한게임 섯다&맞고,NHN Corp.,https://m.hangame.com/,hangame.com,kr,grossing,40,2026-12-11
+947742764,무한의 계단,Neptune Company,https://assets.adxcorp.kr/redirect?url=https://neptunecompany.kr,assets.adxcorp.kr,kr,free,40,2026-12-11
+6450917563,Pizza Ready,"Supercent, Inc.",https://supercent.io/,supercent.io,br|mx,free,40,2026-12-11
+1524253327,Fun 101 Okey - Play Win Online,FAST GAME,http://www.silkworld-tech.com/,silkworld-tech.com,tr,grossing,40,2026-12-11
+1477798980,Mundo Slots - Tragaperras Bar,SPACE GO GAME STUDIO S.L.,http://www.spacego.games,spacego.games,es,grossing,40,2026-12-11
 6749884938,Bubble Wand：Win Real Cash,"BIAGRO,S.A.",https://biagrosa.com,biagrosa.com,de|gb,free,41,2026-12-11
+1254494568,Merkur24 Spielautomaten Casino,Whow Games GmbH,https://www.merkur24.com/,merkur24.com,de|es,grossing,41,2026-12-11
 6811033778,City Transport Manager,PeDePe GbR,https://pedepe.de,pedepe.de,de,free,41,2026-12-11
-1643509748,Merge Cooking®,Happibits,http://game.happibits.com/,game.happibits.com,br|de|gb|us,grossing,42,2026-12-11
-6757140488,Sand Blocks: Drop Puzzle,Rollic Games,http://rollicgames.com/,rollicgames.com,de|gb|jp|us,free|grossing,42,2026-12-11
+1643509748,Merge Cooking®,Happibits,http://game.happibits.com/,game.happibits.com,au|br|ca|de|es|gb|it|kr|mx|sa|tr|us,grossing,42,2026-12-11
+6757140488,Sand Blocks: Drop Puzzle,Rollic Games,http://rollicgames.com/,rollicgames.com,au|ca|de|fr|gb|jp|kr|mx|sa|tr|us,free|grossing,42,2026-12-11
 6755495631,Packz,Packz,https://packz.io/,packz.io,us,free,42,2026-12-11
-6446599770,Rommé Treff - Spaß mit Karten,GameDuell GmbH,https://www.rummy-fun.com/,rummy-fun.com,de,grossing,42,2026-12-11
 1015521325,Fate/Grand Order,Aniplex Inc.,,,jp,grossing,42,2026-12-11
-6807326174,Sandy Bus: Masterpiece,Hyper Surfer Games,https://fingerush.com/,fingerush.com,br|gb|jp|us,free,43,2026-12-11
-370339723,Poker Texas Hold'em: Pokerist,WISE WAVE CORPORATION LIMITED,http://pokerist.com,pokerist.com,br,grossing,43,2026-12-11
-6504332779,Color Block Jam,Rollic Games,http://rollicgames.com/,rollicgames.com,br|de|gb|us,grossing,44,2026-12-11
-6748084174,Smash Fest!,Flow Games Bilisim Yazilim ve Pazarlama Anonim Sirketi,https://www.flowgames.net/,flowgames.net,br|de|gb|jp|us,free,44,2026-12-11
-6742410648,WhoLiked? – Wer hat’s geliket?,IRL Apps,https://join.wholiked.com,join.wholiked.com,de,free,44,2026-12-11
-6450834358,Sunday City: Life Simulator,Kefir,https://www.kefircyprus.com/,kefircyprus.com,br|de|gb|us,free|grossing,45,2026-12-11
-6443755785,Seaside Escape®: Merge & Story,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,br|de|gb|jp|us,grossing,45,2026-12-11
-6757154335,Cube Land Puzzle Game,Rotatelab,https://rotatelab.com,rotatelab.com,de|gb|jp|us,free|grossing,45,2026-12-11
-6760998152,Family Farm Merge,Century Games Innovation Pte. Ltd.,https://www.centurygames.com/,centurygames.com,br|de|gb,free|grossing,45,2026-12-11
+6446599770,Rommé Treff - Spaß mit Karten,GameDuell GmbH,https://www.rummy-fun.com/,rummy-fun.com,de|es|fr|it,grossing,42,2026-12-11
+877638937,Governor of Poker En ligne,Playtika LTD,https://www.governorofpoker.com,governorofpoker.com,es|fr|it,grossing,42,2026-12-11
+947258826,마피아42,"TEAM42 CO., LTD.",https://mafia42.com,mafia42.com,kr,grossing,42,2026-12-11
+6748455155,Impostor - Quien es el Espía,Cosmicode Lda,https://cosmicode.games/imposter,cosmicode.games,es|mx,free,42,2026-12-11
+400201466,Online Soccer Manager (OSM),Gamebasics BV,https://gamebasics.nl,gamebasics.nl,tr,grossing,42,2026-12-11
+6476976929,Truck Star,Century Games Pte. Ltd.,https://www.centurygame.com/,centurygame.com,tr,free,42,2026-12-11
+6807326174,Sandy Bus: Masterpiece,Hyper Surfer Games,https://fingerush.com/,fingerush.com,au|br|ca|gb|jp|kr|us,free,43,2026-12-11
+1579424683,Oxide: Survival Island,HYPERHUG LTD,https://hyperhug.com,hyperhug.com,br|mx|tr,grossing,43,2026-12-11
+1480516829,Free Fire MAX x NARUTO,GARENA INTERNATIONAL I PRIVATE LIMITED,,,es|us,grossing,44,2026-12-11
+447553564,Slotomania™ Casino Slots Game,Playtika LTD,https://slotomania.com,slotomania.com,au|ca|mx,grossing,44,2026-12-11
+6757154335,Cube Land Puzzle Game,Rotatelab,https://rotatelab.com,rotatelab.com,de|fr|gb|jp|mx|us,free|grossing,45,2026-12-11
+6760998152,Family Farm Merge,Century Games Innovation Pte. Ltd.,https://www.centurygames.com/,centurygames.com,au|br|ca|de|es|fr|gb|it|kr|mx|sa|tr,free|grossing,45,2026-12-11
 6819325433,Auto Spiele & Drift - Terra GT,Joe Waldow,,,de,free,45,2026-12-11
-6748950306,Solitaire Associations Journey,Hitapps Games LTD,https://hitappsgames.com/,hitappsgames.com,br|de|gb|us,free|grossing,46,2026-12-11
-6761893238,Top Force: Commander,Century Games Innovation Pte. Ltd.,https://www.centurygames.com/,centurygames.com,br|de|gb|us,free|grossing,46,2026-12-11
-6479970832,Pokémon TCG Pocket,The Pokemon Company,https://tcgpocket.pokemon.com/,tcgpocket.pokemon.com,br|de|gb|jp|us,grossing,46,2026-12-11
-1158967485,Hero Wars: Alliance RPG Legend,Nexters Global LTD,http://nextersglobal.com/,nextersglobal.com,br|de,grossing,46,2026-12-11
+6825025047,Rising Racer,Yigit Oguzhan Atmaca,https://rising-racer.github.io/,rising-racer.github.io,kr,free,45,2026-12-11
+6740521489,PUBG MOBILE FLASH,Tencent Mobile International Limited,,,tr,free|grossing,45,2026-12-11
+6817740842,¿Qué liga multiplica hoy?,"LIGA MULTIPLICA, S.L.",https://ligamultiplica.com,ligamultiplica.com,es,free,45,2026-12-11
+1322399438,Epic Seven,"Smilegate, Inc.",https://www.smilegatemegaport.com/,smilegatemegaport.com,br|ca|fr|kr|us,grossing,46,2026-12-11
+1158967485,Hero Wars: Alliance RPG,Nexters Global LTD,http://nextersglobal.com/,nextersglobal.com,br|ca|de|es|fr|it|sa|tr,grossing,46,2026-12-11
 6480533378,Projeto Grau,Anderson Mateus de Lima,https://h5f009f84.app-ads-txt.com/,h5f009f84.app-ads-txt.com,br,free,46,2026-12-11
-529996768,Bingo Blitz™ - BINGO Games,"Playtika Santa Monica, LLC",http://www.bingoblitz.com,bingoblitz.com,de|gb|us,free|grossing,47,2026-12-11
-6801607933,Idle Missile - Evolve Game,Voodoo,https://www.voodoo.io/,voodoo.io,de|gb|us,free,47,2026-12-11
-850417475,Candy Crush Soda Saga,King,https://king.com,king.com,br|de|gb|us,grossing,48,2026-12-11
+597986893,Plants vs. Zombies™ 2,PopCap,http://www.ea.com/iphone,ea.com,mx,free,46,2026-12-11
+1342611140,Batak Online HD - Spades,Alper Mobile Software Limited,https://alpergames.com,alpergames.com,tr,grossing,46,2026-12-11
+6838865946,Hudut: World Conquest Strategy,Emin Zakizada,https://hudutgame.blogspot.com/,hudutgame.blogspot.com,tr,free,46,2026-12-11
+6760325543,CubeAway - 3DPuzzle,"GOODROID,Inc.",https://goodroid.co.jp/,goodroid.co.jp,ca|de|es|fr|us,free,47,2026-12-11
+1371565796,RAID: Shadow Legends,Plarium Global Ltd,https://raidshadowlegends.com/,raidshadowlegends.com,au|ca|de|fr|gb|it,grossing,47,2026-12-11
+1127108818,EA SPORTS FC™ 27 Companion,Electronic Arts,http://www.ea.com/iphone,ea.com,de|es|fr|gb|it|sa|tr,grossing,47,2026-12-11
+1133463693,메이플스토리M,NEXON Company,https://maplestorym.nexon.com/,maplestorym.nexon.com,kr,grossing,47,2026-12-11
+850417475,Candy Crush Soda Saga,King,https://king.com,king.com,au|br|ca|de|es|fr|gb|it|mx|us,grossing,48,2026-12-11
 1489932710,プロジェクトセカイ カラフルステージ！ feat. 初音ミク,SEGA CORPORATION,https://pjsekai.sega.jp/,pjsekai.sega.jp,jp,grossing,48,2026-12-11
+1117841866,Empires & Puzzles: Match-3 RPG,Small Giant Games,http://www.zynga.com/support/,zynga.com,br|de|it,grossing,48,2026-12-11
 1635318586,Avatar World ®,Pazu Games Ltd,http://pazugames.com,pazugames.com,br,free|grossing,48,2026-12-11
+1569813704,Heavy Machines & Construction,Webperon Office,https://www.webperon.com,webperon.com,tr,free,48,2026-12-11
 6814103261,Tether Up! - ロープで登る協力ゲーム,IBUKI YOSHIDA,https://ibuki3322-max.github.io,ibuki3322-max.github.io,jp,free,49,2026-12-11
-6615077767,Bingo Voyage: Live Bingo Games,VERTEX GAMES PTE. LTD.,https://d39fs9zefqtgqw.cloudfront.net/,d39fs9zefqtgqw.cloudfront.net,de|gb|us,grossing,50,2026-12-11
-6757350661,Police Chief,VoyagerOne,,,br|de|gb|jp,free|grossing,50,2026-12-11
-6836779550,Skyscraper Simulator,SayGames LTD,https://say.games/,say.games,br|de|gb|jp,free,50,2026-12-11
+6823563765,Saqar Alkhaleej,Abdulla Alkatheeri,,,sa,free,49,2026-12-11
+6746328263,Castle Busters,Voodoo,https://www.voodoo.io,voodoo.io,br|ca|de|es|fr|gb|it|mx|sa|tr|us,free|grossing,50,2026-12-11
+6615077767,Bingo Voyage: Live Bingo Games,VERTEX GAMES PTE. LTD.,https://d39fs9zefqtgqw.cloudfront.net/,d39fs9zefqtgqw.cloudfront.net,au|ca|de|es|fr|gb|it|us,grossing,50,2026-12-11
 6737974657,キングダム 覇道,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/,bandainamcoent.co.jp,jp,grossing,50,2026-12-11
 6596745408,ちいかわぽけっと,Applibot Inc.,https://jp.chiikawa-pocket.com/ja/,jp.chiikawa-pocket.com,jp,free,50,2026-12-11
-981633844,Block Craft 3D Simulador,Wildlife Studios,https://www.fungames-forfree.com/games/blockcraft,fungames-forfree.com,br,free,50,2026-12-11
+459035295,Top Eleven Be Football Manager,Nordeus,http://www.topeleven.com,topeleven.com,de|es|fr|gb|it|sa|tr,grossing,50,2026-12-11
+6738469826,Lands of Jail,SINGAPORE JUST GAME TECHNOLOGY PTE.LTD.,,,au|de|es|sa|tr,grossing,50,2026-12-11
+1471486284,한게임 포커,NHN Corp.,https://m.hangame.com/,hangame.com,kr,grossing,50,2026-12-11
+981633844,Block Craft 3D Simulador,Wildlife Studios,https://www.fungames-forfree.com/games/blockcraft,fungames-forfree.com,br|mx|sa|tr,free,50,2026-12-11
+6737874398,Merge Fashion: Romance Story,Wind's Choice Tech Limited,https://infiniplay-game.com/,infiniplay-game.com,mx|sa|tr,free,50,2026-12-11
+1369521645,Words of Wonders: Crossword,FUGO BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI,http://www.fugo.com.tr,fugo.com.tr,tr,free,50,2026-12-11
 6503284107,All in Hole: Black Hole Games,HOMA GAMES,http://www.homagames.com,homagames.com,br|gb|us,grossing,51,2026-12-11
-6754059516,Bus Crowd - Traffic Jam,Hyper Surfer Games,https://fingerush.com/,fingerush.com,br|de|us,free,51,2026-12-11
+1376515087,Age of Origins:Tower Defense,"Hong Kong Ke Mo software Co., Limited",https://www.facebook.com/AgeofOriginsGlobal/,,br|de|fr|it|jp|mx|sa|tr|us,grossing,51,2026-12-11
+485126024,DoubleDown™ Casino Vegas Slots,Double Down Interactive LLC,https://www.doubledowninteractive.com/,doubledowninteractive.com,ca|us,grossing,51,2026-12-11
+6754059516,Bus Crowd - Traffic Jam,Hyper Surfer Games,https://fingerush.com/,fingerush.com,au|br|ca|de|fr|us,free,51,2026-12-11
 1565488936,転生したらスライムだった件 魔王と竜の建国譚【まおりゅう】,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/,bandainamcoent.co.jp,jp,grossing,51,2026-12-11
 6642698438,ウッドパズル：Screw ネジ外すゲーム  - 人気 脳トレ,LONGSEA LINK LIMITED,https://longsealink.com/,longsealink.com,jp,free,51,2026-12-11
-1579424683,Oxide: Survival Island,HYPERHUG LTD,https://hyperhug.com,hyperhug.com,br,grossing,51,2026-12-11
-6751270546,Sword x Staff,Boltray Games,https://game.boltray.com/SwordxStaff?lang=en,game.boltray.com,us,grossing,52,2026-12-11
-6590876141,Color Slide - Hexa Puzzle,SayGames LTD,https://say.games/,say.games,de|gb,free,52,2026-12-11
+1091301948,88 Fortunes™ Casino Pokies,"Phantom EFX, Inc.",http://www.sciplay.com,sciplay.com,au,grossing,51,2026-12-11
+1507872328,"WPL : 홀덤, 토너먼트, 오마하, 올인폴드, 픽앤고",Zempot Inc.,https://www.winjoygame.com/,winjoygame.com,kr,grossing,51,2026-12-11
+1193933380,Head Ball 2 - Football Games,MASOMO LIMITED,https://www.masomo.com,masomo.com,tr,free|grossing,51,2026-12-11
+6751270546,Sword x Staff,Boltray Games,https://game.boltray.com/SwordxStaff?lang=en,game.boltray.com,ca|us,grossing,52,2026-12-11
+1183802626,Fate/Grand Order (English),Aniplex Inc.,http://fate-go.us/,fate-go.us,au|us,grossing,52,2026-12-11
 1397702917,ロマンシング サガ リ・ユニバース/戦略RPG,SQUARE ENIX,https://www.jp.square-enix.com/saga_reuniverse/,jp.square-enix.com,jp,grossing,52,2026-12-11
 6569243522,シノビNEXUS ―閃乱カグラ― (シノネク),HONEY PARADE GAMES Inc.,https://hpgames.jp/,hpgames.jp,jp,free|grossing,52,2026-12-11
-1371565796,RAID: Shadow Legends,Plarium Global Ltd,https://raidshadowlegends.com/,raidshadowlegends.com,de|gb,grossing,53,2026-12-11
+6590876141,Color Slide - Hexa Puzzle,SayGames LTD,https://say.games/,say.games,ca|de|gb,free,52,2026-12-11
+6778730598,모아용: SSS급 영웅 지급 중!,NTRILLGAMES Corp.,https://cafe.naver.com/moayong,cafe.naver.com,kr,free,52,2026-12-11
+1359706682,Standoff 2,AXLEBOLT LTD,https://axlebolt.com/,axlebolt.com,br|tr,grossing,52,2026-12-11
+1091944550,slither.io,Lowtech Studios LLC,,,br|mx,free,52,2026-12-11
+6749012623,Impostor: Juego Espía — Fakeit,smak apps,https://www.smakapps.io,smakapps.io,mx|sa,free|grossing,52,2026-12-11
+1374868881,Car Parking Multiplayer,Aidana Kengbeiil,http://olzhass.net,olzhass.net,mx|tr,free|grossing,52,2026-12-11
+1574151464,جلسة بلوت - Baloot,"Hong Kong Miaya Games Co., Limited",,,sa,grossing,52,2026-12-11
 1554247785,遊戯王 マスターデュエル,KONAMI,https://www.konami.com/yugioh/masterduel/,konami.com,jp,grossing,53,2026-12-11
+6838151333,Beauty Foodie: Sort & Stories,Pexix Inc.,https://www.pexix.com,pexix.com,es|fr|it,free,53,2026-12-11
 1451540497,"StopotS - Stop, Adedonha",Gartic,https://stopots.com,stopots.com,br,free,53,2026-12-11
-1562817072,Mob Control,Voodoo,https://www.voodoo.io/,voodoo.io,de|gb|us,free,54,2026-12-11
+1570095804,Kingdom Guard:Tower Defense TD,TAP4FUN (HONGKONG) LIMITED,https://www.tap4fun.com/,tap4fun.com,sa,grossing,53,2026-12-11
 1211123727,放置少女 - 百花繚乱の萌姫たち,C4 CONNECT K.K.,,,jp,grossing,54,2026-12-11
+1583193717,FanDuel Online Casino,"FanDuel, Inc.",https://casino.fanduel.ca/,casino.fanduel.ca,ca,free,54,2026-12-11
+1558248707,Goose Goose Duck,"Gaggle Studios, Inc.",,,kr,free,54,2026-12-11
 6842362734,Amber Keel,Ford Roy Blackington,,,br,free,54,2026-12-11
+6450843730,Stadiobet Casino,Stadiobet,https://www.stadiobet.mx/,stadiobet.mx,mx,free,54,2026-12-11
+6743131179,Cursed house Multiplayer(GMM),Abdul Rafy Muhammad,https://cursedhousemultiplayer.com,cursedhousemultiplayer.com,tr,free,54,2026-12-11
+1136146687,VIP بلوت,Tamatem Inc.,https://tamatem.co/,tamatem.co,sa,grossing,54,2026-12-11
+6752662891,Piano Game 7: Tiles Music Game,Nguyen Thien,https://com-beatslinger-music-game.netlify.app/app-ads.txt,com-beatslinger-music-game.netlify.app,sa,free,54,2026-12-11
 724594093,LINE：ディズニー ツムツム,LINE Corporation,https://line.me/ja/?game#allProduct,line.me,jp,free|grossing,55,2026-12-11
+1619254071,Honor of Kings,Level Infinite,,,br|ca|es|it,grossing,55,2026-12-11
+1092689152,CodyCross: Mots Croisés,Fanatee,https://fanatee.com/,fanatee.com,es|fr|it|mx,free,55,2026-12-11
+6764201639,총잡이 고양이 - 방치형 키우기,Neptune Company,https://www.treeplla.com/,treeplla.com,kr,free|grossing,55,2026-12-11
 1267900294,Ludo Club・Fun Dice Board Game,Moonfrog,http://moonfroglabs.com,moonfroglabs.com,br,free,55,2026-12-11
-6802597830,Amochiroom Puzzle - Room Sort,红霞 李,https://app-d.claywings.com.ai/claywings/,app-d.claywings.com.ai,de|gb|jp|us,free,56,2026-12-11
-1492722342,Animals & Coins Adventure Game,Innplay Labs,https://www.innplaylabs.com,innplaylabs.com,de|gb,grossing,56,2026-12-11
+6482849843,Juego de Rompecabezas Match 3,FALCON GAMES,https://falcongames.com/,falcongames.com,es|it|mx|sa,free,55,2026-12-11
+6475003879,Tabu Kelime 2026,Yavuz Selim Yildirim,https://developingpinging.blogspot.com/,developingpinging.blogspot.com,tr,free,55,2026-12-11
+1636072966,Mini Soccer Star 2027,VIVA GAMES S.L.,https://www.vivastudios.com/,vivastudios.com,it,free,55,2026-12-11
 1579464667,Pokémon Sleep,The Pokemon Company,https://www.pokemonsleep.net/,pokemonsleep.net,jp,grossing,56,2026-12-11
+1492722342,Animals & Coins Adventure Game,Innplay Labs,https://www.innplaylabs.com,innplaylabs.com,ca|de|gb|it,grossing,56,2026-12-11
+1344700142,UNO!™,Mattel Game Studios HK Limited,http://www.letsplayuno.com/,letsplayuno.com,au|br|de|es|it,free|grossing,56,2026-12-11
+1441742921,마비노기 모바일,NEXON Company,,,kr,grossing,56,2026-12-11
+6828723435,라이징파이터: 나만의 MMA 격투 선수 키우기,Lake Builder Inc.,https://risingfighter.com/,risingfighter.com,kr,free,56,2026-12-11
 6744178618,Elite Auto Brasil : Moto Grau,SOLTY GAMES LTDA,https://www.soltygames.com,soltygames.com,br,free,56,2026-12-11
-1183802626,Fate/Grand Order (English),Aniplex Inc.,http://fate-go.us/,fate-go.us,us,grossing,57,2026-12-11
-6769314786,Food Hunt: Pixel Puzzle,FUNFINITY PTE. LTD,https://vnuteam.store,vnuteam.store,br|de|gb|jp|us,free|grossing,57,2026-12-11
-6775941016,Tiny Ride,Crazy Labs,https://www.crazylabs.com,crazylabs.com,de|gb,free,57,2026-12-11
-6761043541,Last Beacon: Survival,YG Technology FZ-LLC,https://www.lastbeacon.net,lastbeacon.net,br|de|gb,free|grossing,57,2026-12-11
+896112560,Marvel Batalla de Superhéroes,"Kabam Games, Inc.",https://playcontestofchampions.com/?lang=es,playcontestofchampions.com,mx,grossing,56,2026-12-11
+1513504421,Yalla Baloot & Hand,Yalla Technology FZ-LLC,https://www.yallabaloot.com/,yallabaloot.com,sa,grossing,56,2026-12-11
+1086977699,ملك الطاره – هجوله و حوادث,UMX Studio FZ-LLC,https://umxstudio.co/en/,umxstudio.co,sa,free,56,2026-12-11
 1556357398,Pikmin Bloom,"Scopely Explore, Inc.",https://pikminbloom.com/,pikminbloom.com,jp,free,57,2026-12-11
+6756288168,Cookingo: Perfect Meal,Higame Global Limited,https://higameglobal.com/,higameglobal.com,br|de|fr|it|sa,free,57,2026-12-11
+1530025009,PokerGaga: Texas Holdem Poker,"Onecent Technology Co., Limited",https://tech.pokergaga.net/,tech.pokergaga.net,es|fr|it,grossing,57,2026-12-11
+6769617371,블레이드 워: 삼국,EVISTA PTE. LTD.,https://www.evistagame.com/,evistagame.com,kr,free,57,2026-12-11
+1472937920,Virtual Slime,Cider Software LLC,https://www.cidersoftware.com/games/virtual-slime,cidersoftware.com,it,free,57,2026-12-11
 1446254576,Solitaire Cash: Win Real Money,Papaya Gaming,https://www.papaya.com/,papaya.com,gb|us,free,58,2026-12-11
-1389111413,Hole.io,Voodoo,https://www.voodoo.io/,voodoo.io,br|de,free,58,2026-12-11
+6780820379,응 발로 키우기,"Punchline Games Co., Ltd.",https://www.plgames.co.kr,plgames.co.kr,kr,free,58,2026-12-11
+1343688545,ONE PIECE Bounty Rush,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/english/,bandainamcoent.co.jp,sa,grossing,58,2026-12-11
+1453389593,PlayJoy: Juegos con Amigos,Playjoy Games Sociedad Limitada,https://playjoy.com,playjoy.com,es,grossing,58,2026-12-11
 1477455989,ディズニー ツイステッドワンダーランド,Aniplex Inc.,,,jp,grossing,59,2026-12-11
 1469186379,雀魂 -じゃんたま-,"Yostar, Inc.",http://game.mahjongsoul.com,game.mahjongsoul.com,jp,free,59,2026-12-11
-6739124364,Top Tycoon: Coin Theme Empire,Topzest Games Limited,https://topzgames.com/,topzgames.com,br|de|gb,grossing,60,2026-12-11
+1486214495,Brain Test: Tricky Puzzles,UNICO STUDIO,https://unicostudio.co/,unicostudio.co,au|ca|fr|it|mx|sa,free,59,2026-12-11
+6755181382,سنام - راعي النظر,101-Dev,https://raialnadhar.com/,raialnadhar.com,sa,free,59,2026-12-11
+1028362533,Huuuge Casino Slots 777,Huuuge Global Ltd.,https://huuugegames.com/,huuugegames.com,it,grossing,59,2026-12-11
 6771681142,漢字分解パズル,SUNNY HK,http://web-page.nantongxiaobei.top/web-page/10/ZLz4j87O1XzzFC9l,web-page.nantongxiaobei.top,jp,free,60,2026-12-11
+6797907221,Fill Sand: Block Puzzle,Stormborn Inc.,https://www.stormborn.kr,stormborn.kr,kr,free,60,2026-12-11
 6736657479,Global Truck Online,Star Games Apps,https://stargamesapps.com,stargamesapps.com,br,free,60,2026-12-11
+763692274,Grand Theft Auto: San Andreas,Rockstar Games,http://www.rockstargames.com/sanandreas,rockstargames.com,mx,grossing,60,2026-12-11
+1570085024,Wartune Ultra,7road International HK Limited,https://wartuneultra.wan.com/,wartuneultra.wan.com,tr,grossing,60,2026-12-11
+6818206472,Tanik,Bedri Tumturk,https://weareajans.com/tanik/,weareajans.com,tr,free,60,2026-12-11
+1189562312,Slot.com - Tragaperras de Bar,SPACE GO GAME STUDIO S.L.,https://spacego.games,spacego.games,es,grossing,60,2026-12-11
 1608987929,Triumph Arcade,Triumph Arcade,https://www.triumpharcade.com,triumpharcade.com,us,free,61,2026-12-11
-6760325543,CubeAway - 3DPuzzle,"GOODROID,Inc.",https://goodroid.co.jp/,goodroid.co.jp,de|us,free,61,2026-12-11
-945621521,Quick Hit Casino - Vegas Slots,Appchi Media Ltd,https://www.quickhitslot.com/,quickhitslot.com,us,grossing,62,2026-12-11
-1223338261,Solitaire Grand Harvest,Supertreat,http://www.supertreat.net,supertreat.net,de|gb,grossing,62,2026-12-11
-6813899322,Farout - Daily Trivia Quiz,Code Stellar LLC,https://codestellar.co,codestellar.co,gb,free,62,2026-12-11
+1050443738,Photo Roulette,Photo Roulette AS,http://www.photoroulette.app,photoroulette.app,fr,free,61,2026-12-11
+1549027048,Rocket League Sideswipe,Psyonix LLC,https://sideswipe.rocketleague.com/,sideswipe.rocketleague.com,sa,free,61,2026-12-11
+945621521,Quick Hit Casino - Vegas Slots,Appchi Media Ltd,https://www.quickhitslot.com/,quickhitslot.com,au|ca|us,grossing,62,2026-12-11
 6446659989,学園アイドルマスター,Bandai Namco Entertainment Inc.,https://www.bandainamcoent.co.jp/,bandainamcoent.co.jp,jp,grossing,62,2026-12-11
-6762192889,Maze Out! - Tap Puzzle,Grand Games A.Ş.,https://grand.gs/,grand.gs,de|gb|us,free|grossing,63,2026-12-11
-1580601028,Everyday Puzzles: Minigames,Fanatee,http://fanatee.com,fanatee.com,br|de,free,63,2026-12-11
+1223338261,Solitaire Grand Harvest,Supertreat,http://www.supertreat.net,supertreat.net,ca|de|gb|it,grossing,62,2026-12-11
+6813899322,Farout - Daily Trivia Quiz,Code Stellar LLC,https://codestellar.co,codestellar.co,gb,free,62,2026-12-11
+6763222251,Tilt Rips - TCG Pack Opening,Tilt Rips LLC,http://tiltrips.com,tiltrips.com,au|ca,free,62,2026-12-11
+6807107830,축구선수 키우기: 프로 축구 커리어 시뮬레이션,YT Lab,https://ytlab.site/soccer-career/ko/,ytlab.site,kr,free,62,2026-12-11
+1019117289,Burraco Italiano: la sfida,WhatWapp Entertainment,http://www.whatwapp.com,whatwapp.com,it,grossing,62,2026-12-11
 6475892450,キングダム 頂天,Rudel inc.,,,jp,grossing,63,2026-12-11
-1091944550,slither.io,Lowtech Studios LLC,,,br,free,63,2026-12-11
-1089225191,Golf Clash - Golfing Simulator,Electronic Arts,https://www.ea.com/,ea.com,gb|us,grossing,64,2026-12-11
-459035295,Top Eleven Be Football Manager,Nordeus,http://www.topeleven.com,topeleven.com,de|gb,grossing,64,2026-12-11
-6499011827,ドールズフロントライン2：エクシリウム,HaoPlay Limited,,,jp,grossing,64,2026-12-11
-1322399438,Epic Seven,"Smilegate, Inc.",https://www.smilegatemegaport.com/,smilegatemegaport.com,br|us,grossing,65,2026-12-11
+1138264921,Match Masters,Candivore LTD,https://www.candivore.io,candivore.io,de|gb|it|sa|tr,grossing,63,2026-12-11
+6476261995,Age of Empires Mobile,Level Infinite,,,mx,grossing,63,2026-12-11
+1344702806,Tiles Hop: Rhythm Music Ball,Amanotes Pte. Ltd.,https://amanotes.com/,amanotes.com,sa,free,63,2026-12-11
+1089225191,Golf Clash - Golfing Simulator,Electronic Arts,https://www.ea.com/,ea.com,ca|gb|us,grossing,64,2026-12-11
+1356045010,Lotsa Slots™ Casino Slots Game,SpinX Games Limited,https://spinxgames.com/,spinxgames.com,au|us,grossing,64,2026-12-11
+6499011827,ドールズフロントライン2：エクシリウム,HaoPlay Limited,,,jp|kr,grossing,64,2026-12-11
+354902315,Zynga Poker: Texas Holdem Game,Zynga Inc.,https://www.zynga.com,zynga.com,de|gb|it,grossing,64,2026-12-11
+1200391796,June's Journey: Hidden Objects,wooga,https://www.wooga.com,wooga.com,ca|de,grossing,64,2026-12-11
+640477350,بوكر تكساس الاحترافية,DianDian Interactive Holding,,,sa,grossing,64,2026-12-11
+890378044,Toy Blast,Peak Games,https://peak.com,peak.com,br|it|mx|sa|us,grossing,65,2026-12-11
 6745806124,ドットアビス,EXNOA LLC,,,jp,grossing,65,2026-12-11
-1550945606,Soccer Superstar - Futebol,Real Free Soccer,http://soccer-star-52646070.firebaseapp.com,soccer-star-52646070.firebaseapp.com,br,free,65,2026-12-11
+6749853213,Life - 인생 관리 시뮬레이션,CAOX,https://caoxgames.blogspot.com,caoxgames.blogspot.com,kr,free,65,2026-12-11
+1550945606,Soccer Superstar - Futebol,Real Free Soccer,http://soccer-star-52646070.firebaseapp.com,soccer-star-52646070.firebaseapp.com,br|mx|sa|tr,free,65,2026-12-11
+1499081620,Going Balls,SUPERSONIC STUDIOS LTD,https://supersonic.com,supersonic.com,sa,free,65,2026-12-11
 6780891673,Royal Smash! - Physics Puzzle,Cypher Games,https://cyphergames.com,cyphergames.com,gb|us,free,66,2026-12-11
 1576831351,ヘブンバーンズレッド,"WFS, Inc.",https://heaven-burns-red.com/,heaven-burns-red.com,jp,grossing,66,2026-12-11
-6838203800,Yarn Sort Craze!,Superboost Soft Limited,https://www.superboost.info,superboost.info,jp,free,66,2026-12-11
-1558803930,Matching Story - Merge & Match,VERTEX GAMES PTE. LTD.,https://d2mtkrho8gflik.cloudfront.net/,d2mtkrho8gflik.cloudfront.net,de|gb|us,grossing,67,2026-12-11
+6838203800,Yarn Sort Craze!,Superboost Soft Limited,https://www.superboost.info,superboost.info,jp|sa,free,66,2026-12-11
+6756185760,Search It - Hidden Objects,LEAP BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI,https://leapgames.mobi/,leapgames.mobi,br|es|fr|jp|kr,free,66,2026-12-11
+6737595599,Foundation: Galactic Frontier,FunPlus International AG,https://www.foundation.game/,foundation.game,au|ca|de|fr|tr,grossing,66,2026-12-11
+359917414,Solitaire,MobilityWare,https://www.mobilityware.com,mobilityware.com,au|ca,free,66,2026-12-11
+1553777064,Exposed - Who's Most Likely To,vysgames,,,au,free,66,2026-12-11
+1323336775,Wynn Slots - Las Vegas Casino,"Wynn Social, LLC",https://wynnslot.com,wynnslot.com,mx,grossing,66,2026-12-11
+882119723,Beach Buggy Racing,Vector Unit,https://www.vectorunit.com/beach-buggy-racing/,vectorunit.com,mx,free,66,2026-12-11
+1635978552,1 2 3 4 Player Games,Moreno Maio,https://www.jindoblu.com/,jindoblu.com,sa,free,66,2026-12-11
+827784354,Scopa: la Sfida - Online,WhatWapp Entertainment,http://www.whatwapp.com,whatwapp.com,it,free|grossing,66,2026-12-11
+1558803930,Matching Story - Merge & Match,VERTEX GAMES PTE. LTD.,https://d2mtkrho8gflik.cloudfront.net/,d2mtkrho8gflik.cloudfront.net,au|ca|de|es|gb|it|us,grossing,67,2026-12-11
+6475709488,Carnival Tycoon: Coin Games,Wild Candle Spin LLC,https://www.wildcandlespin.com/,wildcandlespin.com,au|br|es|fr|gb|it|sa,grossing,67,2026-12-11
+1487911239,Bingo Frenzy™-Live Bingo Games,VERTEX GAMES PTE. LTD.,https://d3ni9chzy273id.cloudfront.net,d3ni9chzy273id.cloudfront.net,gb|mx,grossing,67,2026-12-11
 6745120053,Find the Imposter,Sven Vucak,,,gb,free,67,2026-12-11
-1117841866,Empires & Puzzles: Match-3 RPG,Small Giant Games,http://www.zynga.com/support/,zynga.com,br|de,grossing,67,2026-12-11
 1662361230,Lichess,LICHESS.ORG,,,de,free,67,2026-12-11
-6475709488,Carnival Tycoon: Coin Games,Wild Candle Spin LLC,https://www.wildcandlespin.com/,wildcandlespin.com,br|gb,grossing,68,2026-12-11
-6757699551,Math Solitaire: Brain Puzzle,Smart Project GmbH,https://flash.smapps.org/,flash.smapps.org,de|gb,free,68,2026-12-11
+1345968745,Helix Jump,Voodoo,https://www.voodoo.io,voodoo.io,br|mx|tr,free,67,2026-12-11
+1526842079,Brain Who? Jogos Mentais,Teos Oyun,https://teosgamestudio.com,teosgamestudio.com,br|mx,free,67,2026-12-11
+959038492,Blackjack 21: Blackjackist,WISE WAVE CORPORATION LIMITED,https://www.blackjackist.com,blackjackist.com,sa,grossing,67,2026-12-11
 1515877221,ブルーアーカイブ,"Yostar, Inc.",,,jp,grossing,68,2026-12-11
-6756185760,Search It - Hidden Objects,LEAP BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI,https://leapgames.mobi/,leapgames.mobi,br|jp,free,68,2026-12-11
+6757699551,Math Solitaire: Brain Puzzle,Smart Project GmbH,https://flash.smapps.org/,flash.smapps.org,ca|de|es|gb,free,68,2026-12-11
+1466736988,카트라이더 러쉬플러스,NEXON Company,https://kartrush.nexon.com/,kartrush.nexon.com,kr,free|grossing,68,2026-12-11
 6840598207,Polaryx,Chengru Peng,,,br,free,68,2026-12-11
-6746636289,Forge Master – Idle RPG,Lessmore GmbH,https://lessmore.games,lessmore.games,de,grossing,69,2026-12-11
+6746636289,Forge Master – Idle RPG,Lessmore GmbH,https://lessmore.games,lessmore.games,de|tr,grossing,69,2026-12-11
 6747201039,NONSTOP CARDS,WE ARE L&P UG (haftungsbeschränkt),https://nonstop.cards,nonstop.cards,de,free,69,2026-12-11
+6817314923,SCRAM: Hide and Seek,Moveera Pty Ltd,https://scramhideandseek.com,scramhideandseek.com,au,free,69,2026-12-11
 6503636810,Screw Match®: ASMR Game,BESTPLAY GAMES PTE. LTD.,https://www.bestplaygame.com,bestplaygame.com,br,free,69,2026-12-11
-6751218764,Yari KonKan - KonKan & domino,Top Information Technology HK Limited,,,de|gb,grossing,70,2026-12-11
-852912420,Summoners War: Sky Arena,Com2uS Corp.,https://www.com2us.com,com2us.com,de,grossing,70,2026-12-11
+951744068,Traffic Rider,Skgames Yazilim Muhendislik Teknoloji Ltd. Sti.,http://www.skgames.net/,skgames.net,br|mx|tr,free,69,2026-12-11
+6842427947,Bi Dürüm?: Dönerci Simülatörü,ARCINTL,https://bidurum.arcintl.app,bidurum.arcintl.app,tr,free,69,2026-12-11
+1598130921,جوابك جوابهم,Abdulrahman Alshimemeri,https://tableknightgames.com/Jawabak-Jawabahom/,tableknightgames.com,sa,free,69,2026-12-11
 1453840513,東京ディバンカー,ZigZaGame Inc.,,,jp,grossing,70,2026-12-11
 1552206075,ドゥームズデイ × デューン 砂の惑星PART3,IGG SINGAPORE PTE. LTD.,http://www.igg.com,igg.com,jp,free,70,2026-12-11
-1606386511,Twerk Race 3D－Corrida e Dança,Freeplay LLC,https://freeplay.io/,freeplay.io,br,free,70,2026-12-11
-890378044,Toy Blast,Peak Games,https://peak.com,peak.com,br|us,grossing,71,2026-12-11
-1138264921,Match Masters,Candivore LTD,https://www.candivore.io,candivore.io,de|gb,grossing,71,2026-12-11
+6751218764,Yari KonKan - KonKan & domino,Top Information Technology HK Limited,,,de|gb,grossing,70,2026-12-11
+852912420,Summoners War: Sky Arena,Com2uS Corp.,https://www.com2us.com,com2us.com,de|fr,grossing,70,2026-12-11
+1520354659,오딘: 발할라 라이징,Kakao Games Corp.,https://odin.kakaogames.com,odin.kakaogames.com,kr,grossing,70,2026-12-11
+6758072393,Fallen Beauty:Juntar e Conto,KINETIC ENERGY WIRELESS(HONG KONG)LIMITED,https://google.yxfx.cc/,google.yxfx.cc,br|tr,grossing,70,2026-12-11
+1606386511,Twerk Race 3D－Corrida e Dança,Freeplay LLC,https://freeplay.io/,freeplay.io,br|mx,free,70,2026-12-11
+6762239563,[11:08]Historias Inquietantes,CHICKEN SKIN LLC,https://app.chickenskin.tokyo/privacy/,app.chickenskin.tokyo,mx,free,70,2026-12-11
+628350003,Lucky Roulette - Game,Kyungjin Lee,http://apptist.co.kr,apptist.co.kr,sa,free,70,2026-12-11
+1483222663,Words of Wonders: Search,FUGO BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI,http://www.fugo.com.tr,fugo.com.tr,it,free,70,2026-12-11
+6743368869,Draft Showdown,Voodoo,http://www.voodoo.io,voodoo.io,ca|es|it|us,free,71,2026-12-11
 778344884,サモンズボード,"GungHo Online Entertainment, Inc.",http://sb.gungho.jp/,sb.gungho.jp,jp,grossing,71,2026-12-11
+6816853767,놀러와 마이홈,SKYWALK,,,kr,grossing,71,2026-12-11
 6761531281,Just Desserts: Revenge & Merge,Century Games Innovation Pte. Ltd.,https://www.centurygame.com/,centurygame.com,br,grossing,71,2026-12-11
-6825222844,Idle Engine Simulator,Mamboo Entertainment,https://ent.mamboo.games/,ent.mamboo.games,gb,free,72,2026-12-11
+6752849675,Supermarket Tycoon Empire,"Celestial Roads, LLC",https://www.celestialroadsgame.com/,celestialroadsgame.com,br|it|tr,grossing,71,2026-12-11
 6502942931,P5X ペルソナ５: The Phantom X,SEGA CORPORATION,https://p5x.jp/,p5x.jp,jp,grossing,72,2026-12-11
 6831628665,フックAim - フック設定クレーンゲーム練習,RITO TANAKA,,,jp,free,72,2026-12-11
-608206510,Farm Heroes Saga,King,http://www.farmheroessaga.com,farmheroessaga.com,br,grossing,72,2026-12-11
-6746328263,Castle Busters,Voodoo,https://www.voodoo.io,voodoo.io,br|de|gb|us,free|grossing,73,2026-12-11
+6825222844,Idle Engine Simulator,Mamboo Entertainment,https://ent.mamboo.games/,ent.mamboo.games,gb|it,free,72,2026-12-11
+1356980152,Jackpot World™ - Casino Slots,SpinX Games Limited,https://spinxgames.com/,spinxgames.com,au|es|mx,grossing,72,2026-12-11
+6475033368,명조:워더링 웨이브,KURO GAMES,https://wutheringwaves.kurogames.com/kr/,wutheringwaves.kurogames.com,kr,grossing,72,2026-12-11
+6751308308,트래블 소트: 컬러 & 매치 (Travel Sort),Happy Hour Games,https://happyhourgames.sg/,happyhourgames.sg,kr,free,72,2026-12-11
+608206510,Farm Heroes Saga,King,http://www.farmheroessaga.com,farmheroessaga.com,br|es|it,grossing,72,2026-12-11
+6805006706,Age of Spirits-Era Espiritual,"LEXIANGCO.,LIMITED",https://www.leyinetwork.com/en/games/,leyinetwork.com,mx,grossing,72,2026-12-11
+6498920694,We Are Cooking: Happy Story,Matryoshka Games (CY) LTD,https://matryoshka.com/,matryoshka.com,mx,free,72,2026-12-11
+6450953550,Top Heroes: Kingdom Saga,River Game HK Limited,https://www.topheroes.com/en/home.html?viewmode=1,topheroes.com,tr,grossing,72,2026-12-11
+6798435057,Dibs: Car Spotting Game,KEVIN BAUR,https://dibs.kevin-baur.com,dibs.kevin-baur.com,it,free,72,2026-12-11
 6450413462,CrownCoins Casino,Sunflower,https://crowncoinscasino.com/,crowncoinscasino.com,us,free,73,2026-12-11
-1344700142,UNO!™,Mattel Game Studios HK Limited,http://www.letsplayuno.com/,letsplayuno.com,br|de,free|grossing,73,2026-12-11
-6814395879,Wool Connect：毛糸パズルゲーム,"Arcloom., Ltd.",https://arcloom.com/,arcloom.com,jp,free,73,2026-12-11
+6503213684,Stake - Real Money Casino,Stake.com,https://stake.com/,stake.com,ca,free,73,2026-12-11
+1041406978,DOFUS Touch,Ankama,https://www.dofus-touch.com/fr/mmorpg/decouvrir,dofus-touch.com,fr,grossing,73,2026-12-11
+6763262759,몬스터헌터 아웃랜더스,Garena Online Private Ltd,http://monsterhunteroutlanders.com/,monsterhunteroutlanders.com,kr,grossing,73,2026-12-11
+6511238101,Mi simulador de supermercado,Game District LLC,http://www.playspare.com,playspare.com,mx|sa,free,73,2026-12-11
+480951901,Okey Plus,Zynga Inc.,,,tr,grossing,73,2026-12-11
+6642710010,War Drone: 3D Shooting Games,Mobile Gaming Studios,https://www.miniclip.com/,miniclip.com,sa,free|grossing,73,2026-12-11
+6473542779,Top Goal: Calcio da Campioni,Nordeus LLC,https://nordeus.com,nordeus.com,it,free|grossing,73,2026-12-11
+6767091927,Jigsaw Drop: Solitaire Puzzle,Runyou Game,https://rygamestudio.com,rygamestudio.com,ca|fr|us,free,74,2026-12-11
 6756641135,ホロライブドリームス,"QualiArts, Inc.",https://www.hololive-dreams.com/,hololive-dreams.com,jp,grossing,74,2026-12-11
 1044039663,みんなで早押しクイズ,"Q ONE, Inc.",https://minhaya.com,minhaya.com,jp,free,74,2026-12-11
-1345968745,Helix Jump,Voodoo,https://www.voodoo.io,voodoo.io,br,free,74,2026-12-11
-538212549,Big Fish Casino: Slots Games,Product Madness,https://www.bigfishcasino.com/login,bigfishcasino.com,us,grossing,75,2026-12-11
-1484354626,Quizduell!,MAG Interactive,http://maginteractive.se,maginteractive.se,de,free,75,2026-12-11
+6673894896,템빨: 오버기어드,NEXON Company,,,kr,free|grossing,74,2026-12-11
+570426586,Payback 2,Apex Designs Games LLP,http://www.apex-designs.net/payback2.html,apex-designs.net,mx,free,74,2026-12-11
+6754877053,Planetwin365: Casinò & Slot,PWO Limited,,,it,free,74,2026-12-11
+538212549,Big Fish Casino: Slots Games,Product Madness,https://www.bigfishcasino.com/login,bigfishcasino.com,ca|sa|us,grossing,75,2026-12-11
+1404165333,Cash Frenzy™ - Slots Casino,SpinX Games Limited,https://spinxgames.com/,spinxgames.com,au|gb|us,grossing,75,2026-12-11
 6760274605,ディズニー スパークリンク・スターズ,"coly, Inc.",https://colyinc.com/sparklink-stars,colyinc.com,jp,grossing,75,2026-12-11
+1484354626,Quizduell!,MAG Interactive,http://maginteractive.se,maginteractive.se,de,free,75,2026-12-11
+6475925341,주술회전 팬텀 퍼레이드,BILIBILI HK LIMITED,,,kr,grossing,75,2026-12-11
 6839496499,Grau: Moto e Rebaixados Brasil,HSAG LLC,https://hsaggroup.com,hsaggroup.com,br,free,75,2026-12-11
-6840410630,Krillio: Rare Trivia,Brosh Investment Group LLC,https://krillio.co/,krillio.co,gb,free,76,2026-12-11
-698255242,Geometry Dash Lite,RobTop Games AB,http://www.robtopgames.com,robtopgames.com,de,free,76,2026-12-11
+510040874,Banana Kong,FDG Entertainment GmbH & Co.KG,https://www.fdg-entertainment.com,fdg-entertainment.com,mx,free,75,2026-12-11
+6503722593,Kalak | كَلَك,Sadu Studios,https://kalak.gg,kalak.gg,sa,free,75,2026-12-11
+1215145992,MONOPOLY Slots Casino: Go Spin,"Phantom EFX, Inc.",http://www.sciplay.com,sciplay.com,au|us,grossing,76,2026-12-11
 1611490041,メメントモリ,"Bank of Innovation, Inc",https://mememori-game.com/,mememori-game.com,jp,grossing,76,2026-12-11
-6771681639,Fish Sort Puzzle:フィッシュソート泡を消そう,BLANKZONET,https://blankzon.com,blankzon.com,jp,free,76,2026-12-11
-6752849675,Supermarket Tycoon Empire,"Celestial Roads, LLC",https://www.celestialroadsgame.com/,celestialroadsgame.com,br,grossing,76,2026-12-11
+6771681639,Fish Sort Puzzle:フィッシュソート泡を消そう,BLANKZONET,https://blankzon.com,blankzon.com,au|ca|jp,free,76,2026-12-11
+6840410630,Krillio: Rare Trivia,Brosh Investment Group LLC,https://krillio.co/,krillio.co,gb,free,76,2026-12-11
+6446516059,캣 히어로 : 방치형 RPG,"Game Duo Co.,Ltd.",https://gameduo.net,gameduo.net,kr,grossing,76,2026-12-11
 1529067679,Warpath: Ace Shooter,Lilith Games,https://warpath.lilith.com/official,warpath.lilith.com,br,free,76,2026-12-11
+1214765807,MadOut 2: Juegos de carreras,Vladislav Ivanchuk,http://madoutgames.com/,madoutgames.com,mx|sa,free,76,2026-12-11
 1602508478,Word Search Explorer®,PlaySimple Games Pte Ltd,https://playsimple.in,playsimple.in,gb|us,free,77,2026-12-11
 1032346221,妖怪ウォッチ ぷにぷに,Level-5 Inc.,https://yokai-punipuni.jp/,yokai-punipuni.jp,jp,grossing,77,2026-12-11
+6749251466,쿠키런 키우기 - 쿠키런: 크럼블,Devsisters,https://www.devsisters.com/,devsisters.com,kr,grossing,77,2026-12-11
+6760818996,"TopTop: 게임, 채팅 & 친구들",MX INNOVATION PTE. LTD.,https://toptopworld.net,toptopworld.net,kr,free,77,2026-12-11
 1464689103,Family Island — Farming game,Melsoft,http://www.moonactive.com,moonactive.com,br,grossing,77,2026-12-11
 1374403536,BitLife - Simulação de Vida,"Candywriter, LLC",http://www.candywriter.com,candywriter.com,br,free,77,2026-12-11
-6756288168,Cookingo: Perfect Meal,Higame Global Limited,https://higameglobal.com/,higameglobal.com,br|de,free,78,2026-12-11
 1494428618,あんさんぶるスターズ！！Music,Happy Elements K.K,,,jp,grossing,78,2026-12-11
 6811773139,Arrow Junction: Logic Puzzle,QBA TECH LIMITED,https://roguepanda.fun/,roguepanda.fun,jp,free,78,2026-12-11
-1254494568,Merkur24 Spielautomaten Casino,Whow Games GmbH,https://www.merkur24.com/,merkur24.com,de,grossing,79,2026-12-11
+6759098797,Aniimo,PAWPRINT INTERACTIVE ENTERTAINMENT PTE. LTD,https://www.aniimo.com/,aniimo.com,br|fr,grossing,78,2026-12-11
+1118431695,Bowmasters - Shooting Games,Playgendary Limited,https://newplg.dev/,newplg.dev,mx,free,78,2026-12-11
+723566215,جوالك على راسك,Abdullah Alesmaeil,https://www.tapnext.com/ar/apps/headsup.html,tapnext.com,sa,free,78,2026-12-11
+6463715971,Sea of Conquest: Pirate War,FunPlus International AG,,,es,grossing,78,2026-12-11
 6777942798,Arrow Puzzle 3D - アローパズルゲーム,Easybrain Ltd,https://easybrain.com,easybrain.com,jp,free,79,2026-12-11
+6815222000,Wikicards : Wiki TCG,Rayan Adamczak,https://wikicards.app/,wikicards.app,fr,free|grossing,79,2026-12-11
+6748004690,SOL: enchant,Netmarble Corporation,http://sol.netmarble.com,sol.netmarble.com,kr,grossing,79,2026-12-11
+6800343219,더 루키: 고교야구선수 키우기,The Rookie Lab,https://therookielab.app/,therookielab.app,kr,free,79,2026-12-11
 6470471626,Jogos Offline - Sem internet,720 Media LLC,https://720.media,720.media,br,free,79,2026-12-11
-1480516829,Free Fire MAX x NARUTO,GARENA INTERNATIONAL I PRIVATE LIMITED,,,us,grossing,80,2026-12-11
+6479681534,Hunting Sniper : Safari,SPARKS INFORMATION (SINGAPORE) PTE. LTD.,https://www.huntingsniper.games/,huntingsniper.games,sa,grossing,79,2026-12-11
+6444195728,Super Drift & Crashes,Ahmed Sabah,https://superdriftcrashes.com/app-ads.txt,superdriftcrashes.com,sa,free,79,2026-12-11
 6744304405,Cider Casino - Real Money,Mystic Mirror Studio Limited,,,us,free,80,2026-12-11
 6775403879,マビノギモバイル,"NEXON Co., Ltd.",,,jp,grossing,80,2026-12-11
 6752386103,スキュアジャム：フードゲーム (Skewer Jam),Zego Global Pte Ltd,https://zegostudio.com,zegostudio.com,jp,free,80,2026-12-11
-1526842079,Brain Who? Jogos Mentais,Teos Oyun,https://teosgamestudio.com,teosgamestudio.com,br,free,80,2026-12-11
-6743368869,Draft Showdown,Voodoo,http://www.voodoo.io,voodoo.io,us,free,81,2026-12-11
-6749889618,Whisper Castle: Merge & Story,Microfun Limited,https://www.microfun.com/indexEN.html,microfun.com,gb,free|grossing,81,2026-12-11
-6780387121,波乱水世界,Hong Kong Just Game Technology Limited,,,jp,free,81,2026-12-11
-6447961802,Football League™ 2027,MOBILE SOCCER,https://soccer-league-7aa37.web.app,soccer-league-7aa37.web.app,br,free,81,2026-12-11
-785537179,Heart of Vegas - Casino Slots,Product Madness,http://www.productmadness.com,productmadness.com,us,grossing,82,2026-12-11
-1404165333,Cash Frenzy™ - Slots Casino,SpinX Games Limited,https://spinxgames.com/,spinxgames.com,gb|us,grossing,82,2026-12-11
+6514315118,Car Parking Multiplayer 2,Aidana Kengbeiil,https://olzhass.net/,olzhass.net,mx|sa|tr,free|grossing,80,2026-12-11
+719525810,WSOP Texas Holdem Poker Game,Playtika LTD,https://playwsop.com/,playwsop.com,au|ca,grossing,81,2026-12-11
+1483058899,Project Makeover,"Magic Tavern, Inc.",https://www.magictavern.com/,magictavern.com,au|ca|es|it|mx|sa,grossing,81,2026-12-11
+1609579024,BetMGM Casino - Real Money,BetMGM,https://casino.on.betmgm.ca/en/casino,casino.on.betmgm.ca,ca,free,81,2026-12-11
+6757842125,삼국지 전기판,Qookka Entertainment Limited,https://sangokushi-senkiban.qookkagames.co.kr/,sangokushi-senkiban.qookkagames.co.kr,kr,grossing,81,2026-12-11
+6447961802,Football League™ 2027,MOBILE SOCCER,https://soccer-league-7aa37.web.app,soccer-league-7aa37.web.app,br|sa,free,81,2026-12-11
 1524742294,三國志 真戦,Qookka Entertainment Limited,https://sangokushi.qookkagames.jp/prism-kldd0u80,sangokushi.qookkagames.jp,jp,grossing,82,2026-12-11
 6805425937,間違い探し 海の生き物 - 水族館の脳トレパズル,Yuki Kodama,https://airdpnw.com/umimatigai/,airdpnw.com,jp,free,82,2026-12-11
-1619254071,Honor of Kings,Level Infinite,,,br,grossing,82,2026-12-11
-1104692136,Cobra.io: Jogo de Cobra Online,Kooapps,https://www.kooapps.com,kooapps.com,br,free,82,2026-12-11
-1376515087,Age of Origins:Tower Defense,"Hong Kong Ke Mo software Co., Limited",https://www.facebook.com/AgeofOriginsGlobal/,,br|de|jp|us,grossing,83,2026-12-11
+993090598,Ludo King,GAMETION GLOBAL TECHNOLOGIES PTE LIMITED,http://gametionglobal.com,gametionglobal.com,au|gb,free,82,2026-12-11
+6793854765,후더덕 서바이벌,Joy Net Games,https://privacy.joynetgame.com/privacy/kr,privacy.joynetgame.com,kr,grossing,82,2026-12-11
+6566177585,나 혼자 만렙 키우기,"Punchline Games Co., Ltd.",https://www.plgames.co.kr/,plgames.co.kr,kr,free,82,2026-12-11
+1462556579,Fun Race 3D: ¡corre y gana!,AI Games FZ,https://aigames.ae/,aigames.ae,mx,free,82,2026-12-11
+6822256962,Taxi Rank Tycoon,OKAN IRTIS,https://oirtis.github.io/,oirtis.github.io,tr,free,82,2026-12-11
+1435888262,Texas Poker:EN,BOYAA INTERACTIVE(VIET NAM)COMPANY LIMITIED,,,sa,grossing,82,2026-12-11
 6768564100,Bruno Reels Casino,EverPrime Futures Inc.,https://everprimefuturesinc.com/,everprimefuturesinc.com,us,free,83,2026-12-11
-1599937506,"Warhammer 40,000: Tacticus ™",Snowprint Studios AB,https://tacticusgame.com/,tacticusgame.com,gb,grossing,83,2026-12-11
-1200391796,June's Journey: Hidden Objects,wooga,https://www.wooga.com,wooga.com,de,grossing,83,2026-12-11
 6450412255,SUPERSTAR EBiDAN,"DalcomSoft Japan, Inc.",https://superstarebidan.jp/,superstarebidan.jp,jp,grossing,83,2026-12-11
 6473767344,キノコ伝説 x TVアニメ 『進撃の巨人』コラボ中,Joy Net Games,https://kinoden.acenetgamejp.com/pre-landing-tw/,kinoden.acenetgamejp.com,jp,free,83,2026-12-11
-1160056295,Mobile Legends: Bang Bang,MOONTON,https://www.facebook.com/MobileLegendsOnline,,br,grossing,83,2026-12-11
-951744068,Traffic Rider,Skgames Yazilim Muhendislik Teknoloji Ltd. Sti.,http://www.skgames.net/,skgames.net,br,free,83,2026-12-11
-6767091927,Jigsaw Drop: Solitaire Puzzle,Runyou Game,https://rygamestudio.com,rygamestudio.com,us,free,84,2026-12-11
-6443509128,Skat Treff: Werde Skat Meister,GameDuell GmbH,https://www.skattreff.de,skattreff.de,de,grossing,84,2026-12-11
+1599937506,"Warhammer 40,000: Tacticus ™",Snowprint Studios AB,https://tacticusgame.com/,tacticusgame.com,es|gb,grossing,83,2026-12-11
+1442749804,Sudoku - Sudoku classique,Oakever Games,https://oakevergames.com,oakevergames.com,fr|kr,free,83,2026-12-11
+6745164499,이클립스: 더 어웨이크닝,"Smilegate, Inc.",https://eclipse.onstove.com/ko/home,eclipse.onstove.com,kr,grossing,83,2026-12-11
+1592081003,MARVEL SNAP,Second Dinner Studios Inc.,https://www.marvelsnap.com/,marvelsnap.com,it,grossing,83,2026-12-11
+6794320792,Sì o no - Senza dibattere,Mickael Barthemy,https://ouiounonsansdebattre.fr/it,ouiounonsansdebattre.fr,it,free,83,2026-12-11
+6830205266,Second Radar: Adivina canción,Jesus Mayoral Itarte,https://secondradar.com,secondradar.com,es,free,83,2026-12-11
 6814175899,角栓抜き名人 - いちご鼻スッキリ,Takeaki Hashimoto,,,jp,free,84,2026-12-11
+6443509128,Skat Treff: Werde Skat Meister,GameDuell GmbH,https://www.skattreff.de,skattreff.de,de,grossing,84,2026-12-11
+1582390510,한게임포커 클래식 - 7포커 홀덤 섯다 훌라 슬롯,NHN Corp.,https://m.hangame.com,hangame.com,kr,grossing,84,2026-12-11
 722428252,Praia Bingo: Jogo de Bingo,Pipa Studios Desenvolvimento de Sistemas Ltda,http://www.pipastudios.com/,pipastudios.com,br,grossing,84,2026-12-11
-6820001197,Snowbound Adventure,Playrix,,,gb,free,85,2026-12-11
+1492005122,Diablo Immortal,"Blizzard Entertainment, Inc.",https://diabloimmortal.blizzard.com/,diabloimmortal.blizzard.com,es|tr,grossing,84,2026-12-11
+1467648713,Critical Strike CS: Online FPS,VERTIGOGAMES,https://www.vertigogames.co,vertigogames.co,tr,free,84,2026-12-11
 985900455,ドラゴンエッグ　仲間との出会い,Rudel inc.,,,jp,grossing,85,2026-12-11
-6759098797,Aniimo,PAWPRINT INTERACTIVE ENTERTAINMENT PTE. LTD,https://www.aniimo.com/,aniimo.com,br,grossing,85,2026-12-11
+6820001197,Snowbound Adventure,Playrix,,,gb,free,85,2026-12-11
+848091833,냥코 대전쟁,ponos corporation,https://battlecats.club/kr/,battlecats.club,kr,grossing,85,2026-12-11
+561941526,Dragon City: RPG de Estratégia,Socialpoint,https://www.dragoncitygame.com/,dragoncitygame.com,br|mx,grossing,85,2026-12-11
 1193550697,Carro Dirigindo Jogos,Lavkush Gupta,https://www.appsoleutgames.com/,appsoleutgames.com,br,free,85,2026-12-11
-1607122287,Triple Match 3D,Boombox Games LTD,https://www.boomboxgames.net/,boomboxgames.net,us,grossing,86,2026-12-11
-1198143062,Ludo STAR,Gameberry Labs,http://gameberrylabs.com/,gameberrylabs.com,gb,grossing,86,2026-12-11
-6737595599,Foundation: Galactic Frontier,FunPlus International AG,https://www.foundation.game/,foundation.game,de,grossing,86,2026-12-11
+6738351841,Drive Mad,WebVentures B.V.,https://www.fancade.com/,fancade.com,sa,free,85,2026-12-11
+1607122287,Triple Match 3D,Boombox Games LTD,https://www.boomboxgames.net/,boomboxgames.net,mx|us,grossing,86,2026-12-11
+1661609258,Royal Jackpot Slots & Pokies,Zadok Limited,http://www.myzadok.com,myzadok.com,au,grossing,86,2026-12-11
+6755186220,Invokers: Titan Legacy,HitZone Inc.,https://invokers.com,invokers.com,au|fr,grossing,86,2026-12-11
+6443477650,한게임 로얄홀덤,NHN Corp.,https://m.hangame.com/,hangame.com,kr,grossing,86,2026-12-11
+6836331107,Contractor Online: Builder,Caner Altuntas,https://muteahhit.app,muteahhit.app,tr,free,86,2026-12-11
+6499567450,ملك الورق - هاند & بلوت,Yopoke,,,sa,grossing,86,2026-12-11
+1545567989,Number Match: Juego de números,Easybrain Ltd,https://easybrain.com,easybrain.com,es,free,86,2026-12-11
 1020109860,ゴールデンホイヤー スロット〜パチンコ·パチスロカジノゲーム,"International Games System Co., Ltd.",https://www.golden-hoyeah.com/,golden-hoyeah.com,jp,grossing,87,2026-12-11
 6756913359,Brick Blast - ブロック崩し,Easybrain Ltd,https://easybrain.com,easybrain.com,jp,free,87,2026-12-11
+870442795,오목의 달인,SUD Inc.,http://www.studioupdown.com/,studioupdown.com,kr,free,87,2026-12-11
 6797583890,Fill It: Organize Puzzle,Quoc Thuan Mai,https://fashion-team.github.io,fashion-team.github.io,br,free,87,2026-12-11
+6754464806,Car Evolve,Heseri Games Inc,https://heseri.io,heseri.io,es|it,free,87,2026-12-11
 6747028173,Hole Stars: Puzzle Game,Moon Active,http://www.moonactive.com,moonactive.com,gb|us,grossing,88,2026-12-11
+6740838442,먼작귀 포켓,Applibot Inc.,https://gl.chiikawa-pocket.com/ko/,gl.chiikawa-pocket.com,kr,free,88,2026-12-11
 6747063674,Brain Puzzle 2: Logic Twist,SmallStep Dev Team,https://www.smallstepinfo.com/,smallstepinfo.com,br,free,88,2026-12-11
-485126024,DoubleDown™ Casino Vegas Slots,Double Down Interactive LLC,https://www.doubledowninteractive.com/,doubledowninteractive.com,us,grossing,89,2026-12-11
-1517783697,原神,COGNOSPHERE PTE. LTD.,https://genshin.hoyoverse.com/ja,genshin.hoyoverse.com,br|jp,grossing,89,2026-12-11
+1017551780,Disney Emoji Blitz Game,"Jam City, Inc.",https://jamcity.helpshift.com/a/emoji-blitz/,jamcity.helpshift.com,mx,grossing,88,2026-12-11
+930574573,Sniper 3D: Shooting Gun Games,Wildlife Studios,https://wildlifestudios.com/games/sniper-3d/,wildlifestudios.com,mx,free,88,2026-12-11
+1506144252,TRT Bil Bakalım,Turkiye Radyo ve Televizyon Kurumu,,,tr,free,88,2026-12-11
+6755758299,اكس كلاش,9z Games(HK),,,sa,grossing,88,2026-12-11
+6776522053,GOGO! Blast,Nebula Studio,https://www.hurelax.com,hurelax.com,ca|sa|us,free,89,2026-12-11
+1517783697,原神,COGNOSPHERE PTE. LTD.,https://genshin.hoyoverse.com/ja,genshin.hoyoverse.com,br|jp|mx|tr,grossing,89,2026-12-11
+6444274471,뉴포리아: 서바이벌,Aimed Incorporated,https://eclipse.aimed.xyz/,eclipse.aimed.xyz,kr,free,89,2026-12-11
 1270393677,Gartic.io,Gartic,https://gartic.io,gartic.io,br,free,89,2026-12-11
-6446389130,Puzzles & Chaos: Frozen Castle,"BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",https://gsupport.37games.com/home?package=com.global.pnck.ios,gsupport.37games.com,de,grossing,90,2026-12-11
+6447750990,CoPlay: 2 Player Games Offline,"Vision Blueprint Technology Co., Limited",http://visionblueprinttech.com,visionblueprinttech.com,sa,free,89,2026-12-11
 1478829750,デュエル・マスターズ プレイス,"TOMY Company,Ltd.",https://dmps.takaratomy.co.jp/,dmps.takaratomy.co.jp,jp,grossing,90,2026-12-11
+6446389130,Puzzles & Chaos: Frozen Castle,"BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",https://gsupport.37games.com/home?package=com.global.pnck.ios,gsupport.37games.com,de,grossing,90,2026-12-11
+6738163891,뱀피르,Netmarble Corporation,http://vampir.netmarble.com,vampir.netmarble.com,kr,grossing,90,2026-12-11
 6465079375,Golden Truco: Domino&Buraco,Joyspark Game,https://joysparkgame.com/policy/privacy-agreement.html,joysparkgame.com,br,grossing,90,2026-12-11
-657500465,Meu Talking Tom,Outfit7 Limited,https://talkingtomandfriends.com/apps,talkingtomandfriends.com,br,free,90,2026-12-11
+657500465,Meu Talking Tom,Outfit7 Limited,https://talkingtomandfriends.com/apps,talkingtomandfriends.com,br|mx|tr,free,90,2026-12-11
+1645842987,Rent Please! Landlord Sim,"Shimmer Games Co., Ltd.",https://shimmergames.com/,shimmergames.com,sa,free,90,2026-12-11
+6475327717,Match Rush 3D: ASMR Care,BESTPLAY GAMES PTE. LTD.,https://www.bestplaygame.com,bestplaygame.com,it,free,90,2026-12-11
 6450110217,Triple Match City,Breeze Games L.L.C-FZ,https://breezegames.com,breezegames.com,us,grossing,91,2026-12-11
-1465731199,2 Player Games : Offline Games,Moreno Maio,https://www.jindoblu.com/,jindoblu.com,br|de,free,91,2026-12-11
 6756044415,今生は恋より茶に生きる,FUNDOLL GLOBAL LIMITED,https://www-mhcl.ouo7.com/gw-ja/PC/,www-mhcl.ouo7.com,jp,grossing,91,2026-12-11
+1474599374,라이즈 오브 킹덤즈,Lilith Games,https://rok-kr.lilith.com/,rok-kr.lilith.com,kr,grossing,91,2026-12-11
+6740766025,Gecko Out,Rollic Games,http://rollicgames.com/,rollicgames.com,mx,grossing,91,2026-12-11
+6809785130,Vernum Mutar,Christopher Offord,,,it,free,91,2026-12-11
 1475514684,Bubble Cash,Papaya Gaming,https://www.papaya.com/,papaya.com,us,free,92,2026-12-11
-1127108818,EA SPORTS FC™ 27 Companion,Electronic Arts,http://www.ea.com/iphone,ea.com,de|gb,grossing,92,2026-12-11
-1366478176,Meta Horizon,"Meta Platforms, Inc.",https://www.meta.com/quest,meta.com,gb,free,92,2026-12-11
 6746180100,幻想水滸伝 STAR LEAP,KONAMI,https://www.konami.com/games/suikoden/star_leap/,konami.com,jp,grossing,92,2026-12-11
+1366478176,Meta Horizon,"Meta Platforms, Inc.",https://www.meta.com/quest,meta.com,gb,free,92,2026-12-11
+1206967173,Yahtzee® with Buddies Dice,"Scopely, Inc.",http://www.scopely.com,scopely.com,ca,grossing,92,2026-12-11
+1453837845,Charades - Family & Party Game,Dmytro Cheverda,,,au,free,92,2026-12-11
+1509450845,쿠키런: 킹덤,Devsisters,https://www.devsisters.com/ko/,devsisters.com,kr,grossing,92,2026-12-11
+6811006356,Foodie Pop!,ABI GLOBAL LTD.,https://abigames.com.vn/,abigames.com.vn,kr,free,92,2026-12-11
 1008857841,Pipa Combate,Rafael Mayworn,http://pipacombate.com,pipacombate.com,br,free,92,2026-12-11
-6776522053,GOGO! Blast,Nebula Studio,https://www.hurelax.com,hurelax.com,us,free,93,2026-12-11
-1487911239,Bingo Frenzy™-Live Bingo Games,VERTEX GAMES PTE. LTD.,https://d3ni9chzy273id.cloudfront.net,d3ni9chzy273id.cloudfront.net,gb,grossing,93,2026-12-11
+1619948547,Backgammon Plus - Board Games,Zynga Inc.,https://www.zynga.com/,zynga.com,tr,grossing,92,2026-12-11
+6760269159,The Empire | الامبراطورية,SUHAIL MADKHALI,https://elife-6491f.web.app/,elife-6491f.web.app,sa,free,92,2026-12-11
+6767180267,Satisfying Clean ASMR,DongZ Game,https://dongzgame.com,dongzgame.com,it,free,92,2026-12-11
 6799009278,ダックサバイバー,Joy Net Games,https://www.acenetgamejp.com,acenetgamejp.com,jp,grossing,93,2026-12-11
+6560107504,Manhunt: Hide and Seek,Integrated Reality Labs Inc.,https://manhuntgames.com,manhuntgames.com,au,free,93,2026-12-11
+880047117,앵그리버드 2 (Angry Birds 2),Rovio Entertainment Oyj,https://www.rovio.com,rovio.com,kr|mx,free|grossing,93,2026-12-11
 1241932094,Last Day on Earth: Survival,Kefir,https://www.kefircyprus.com/,kefircyprus.com,br,grossing,93,2026-12-11
-354902315,Zynga Poker: Texas Holdem Game,Zynga Inc.,https://www.zynga.com,zynga.com,de|gb,grossing,94,2026-12-11
+6797530374,Jam Bus:Sandfall,Nova Games Technology Limited,http://novagames.ltd,novagames.ltd,mx,grossing,93,2026-12-11
+1449842729,"PK XD: Fun, friends & games",Wildlife Studios,http://afterverse.com,afterverse.com,tr,free|grossing,93,2026-12-11
+6754558455,Marble Sort: Ball Color Puzzle,Voodoo,https://www.voodoo.io,voodoo.io,sa,grossing,93,2026-12-11
+6747710694,Bulldozer Master: Crush & Mine,"Supercent, Inc.",https://supercent.io,supercent.io,it,free,93,2026-12-11
 1619722298,信長の野望 覇道,"KOEI TECMO GAMES CO., LTD.",,,jp,grossing,94,2026-12-11
+6755585789,チート勇者～インベントリ攻略ゲー～RPG,"5minlab Co., Ltd.",https://overgearedhero.com,overgearedhero.com,jp|kr,grossing,94,2026-12-11
+1591887467,Cash Club Casino - Vegas Slots,SpinX Games Limited,https://spinxgames.com/,spinxgames.com,au,grossing,94,2026-12-11
+1229618961,Rider,Ketchapp,http://www.ketchappgames.com,ketchappgames.com,fr|kr,free,94,2026-12-11
 565061887,RallyAces Poker - Texas Holdem,Outerdawn Limited,,,br,grossing,94,2026-12-11
 1644102824,BLACK RUSSIA,BLACKHUB GAMES FZCO,,,br,free,94,2026-12-11
+6739345737,Palmon: Survival,LILITH TECHNOLOGY HONG KONG LIMITED,,,it,grossing,94,2026-12-11
 921022358,Star Wars™: Galaxy of Heroes,Electronic Arts,http://starwars.ea.com/starwars/galaxy-of-heroes,starwars.ea.com,us,grossing,95,2026-12-11
 6761896313,Victory Blast Casino,Luma Field Inc,https://victoryblastwin.com/,victoryblastwin.com,us,free,95,2026-12-11
-6815260519,Ludo Go! - Dice Board Games,Easybrain Ltd,https://easybrain.com,easybrain.com,gb,free,95,2026-12-11
-6755734296,Make it Meme - Party Game,prealpha Games,https://makeitmeme.com,makeitmeme.com,de,free,95,2026-12-11
 666206963,セガNET麻雀 MJ,SEGA CORPORATION,http://sega-mj.com,sega-mj.com,jp,grossing,95,2026-12-11
 991847114,出荷ぶた-養豚場育成ゲーム！放置で癒しの牧場経営,"EAGLE, K.K.",https://eagle-developers.com,eagle-developers.com,jp,free,95,2026-12-11
+6815260519,Ludo Go! - Dice Board Games,Easybrain Ltd,https://easybrain.com,easybrain.com,gb,free,95,2026-12-11
+6755734296,Make it Meme - Party Game,prealpha Games,https://makeitmeme.com,makeitmeme.com,de,free,95,2026-12-11
+586634331,House of Fun: Casino Slots,PLAYTIKA UK - HOUSE OF FUN LIMITED,https://www.houseoffun.com/,houseoffun.com,au,grossing,95,2026-12-11
+420009108,Temple Run,"Imangi Studios, LLC",http://www.imangistudios.com,imangistudios.com,fr,free,95,2026-12-11
+6740026253,오피스 퀸 키우기,Wish Interactive Technology Limited,https://queen.wishgamer.com/,queen.wishgamer.com,kr,grossing,95,2026-12-11
 6815510937,ZodiacMerge,ZodiacMerge,,,br,free,95,2026-12-11
-1215145992,MONOPOLY Slots Casino: Go Spin,"Phantom EFX, Inc.",http://www.sciplay.com,sciplay.com,us,grossing,96,2026-12-11
-993090598,Ludo King,GAMETION GLOBAL TECHNOLOGIES PTE LIMITED,http://gametionglobal.com,gametionglobal.com,gb,free,96,2026-12-11
+667645433,Okey!,Ahoy Games,https://www.ahoygames.com/games/okey/,ahoygames.com,tr,free,95,2026-12-11
+1638909330,Amer: The Chase Hit and Run,Mad Hook,https://www.madhook.io/app-ads.txt,madhook.io,sa,free,95,2026-12-11
+1434561536,F1® Clash - Official 2026 Game,Hutch Games Ltd,https://www.hutch.io/,hutch.io,es,grossing,95,2026-12-11
 6742132674,パワプロアドベンチャーズ,KONAMI,https://img.konami.com/pawa/adventures/,img.konami.com,jp,grossing,96,2026-12-11
-561941526,Dragon City: RPG de Estratégia,Socialpoint,https://www.dragoncitygame.com/,dragoncitygame.com,br,grossing,96,2026-12-11
+1578212119,Jackpot Master™ Slots-Casino,Zeroo Gravity Games LLC,http://zeroogravitygames.com/,zeroogravitygames.com,au,grossing,96,2026-12-11
+887947640,CSR 2 Mobile Drag Racing Game,Zynga Inc.,https://www.zynga.com/,zynga.com,mx,grossing,96,2026-12-11
+1407852246,Happy Color® juegos de pintar,X-Flow,https://xflowgames.com/,xflowgames.com,mx,free,96,2026-12-11
+1453989822,Aquapark.io,Voodoo,https://www.voodoo.io,voodoo.io,sa,free,96,2026-12-11
+6824177083,THE GOAT: Crea la Tua Leggenda,2cm studio,https://www.2cm.studio/,2cm.studio,it,free,96,2026-12-11
 1478990007,アークナイツ,"Yostar, Inc.",,,jp,grossing,97,2026-12-11
 6832461356,[777Real]パチスロ かぐや様は告らせたい,"Sammy Networks Co., Ltd.",,,jp,free,97,2026-12-11
-1359706682,Standoff 2,AXLEBOLT LTD,https://axlebolt.com/,axlebolt.com,br,grossing,97,2026-12-11
+1462060332,DraftKings Casino - Real Money,DraftKings,https://casino.draftkings.com/,casino.draftkings.com,ca,free,97,2026-12-11
+1470173983,AION2,NC Corp.,https://aion2.plaync.com,aion2.plaync.com,kr,grossing,97,2026-12-11
 1581869942,Stop 2 - Adedonha Online,Fanatee,https://fanatee.com/,fanatee.com,br,free,97,2026-12-11
-6738469826,Lands of Jail,SINGAPORE JUST GAME TECHNOLOGY PTE.LTD.,,,de,grossing,98,2026-12-11
-1366526331,PUBG MOBILE - 世界一のバトルロイヤル！,KRAFTON Inc,https://battlegroundsmobile.kr/,battlegroundsmobile.kr,jp,grossing,98,2026-12-11
+1323957120,Granny,Dennis Vukanovic,https://dvlopergames.com,dvlopergames.com,mx,free,97,2026-12-11
+6503262430,Social Gamebox: Impostor Game,Madami UG (haftungsbeschraenkt),,,tr,free,97,2026-12-11
 6837705456,Cheese Run チーズラン：坂道ころころ逃走ゲーム,Mustafa Bugra Sozeri,https://mobtive.com,mobtive.com,jp,free,98,2026-12-11
-6758072393,Fallen Beauty:Juntar e Conto,KINETIC ENERGY WIRELESS(HONG KONG)LIMITED,https://google.yxfx.cc/,google.yxfx.cc,br,grossing,98,2026-12-11
+6751086804,그놈은 드래곤,GameTree Entertainment,,,kr,grossing,98,2026-12-11
+1510097347,더 스파이크 크로스,SUNCYAN,https://www.suncyan.com/,suncyan.com,kr,free,98,2026-12-11
 1664415775,Cozinha Real,Matryoshka Games (CY) LTD,https://matryoshka.com/,matryoshka.com,br,free,98,2026-12-11
-1356045010,Lotsa Slots™ Casino Slots Game,SpinX Games Limited,https://spinxgames.com/,spinxgames.com,us,grossing,99,2026-12-11
-775402833,WWE SuperCard Card Battler,2K,https://wwe.2k.com/supercard/,wwe.2k.com,gb,grossing,99,2026-12-11
+6739904487,101 Okey Hall-Batak&Slot,H2 GAMES PTE. LTD.,https://www.okeykafe.com/,okeykafe.com,tr,grossing,98,2026-12-11
 1176070496,君の目的はボクを殺すこと３,FUNDOSHI PARADE K.K.,http://fundoshiparade.com/,fundoshiparade.com,jp,grossing,99,2026-12-11
+775402833,WWE SuperCard Card Battler,2K,https://wwe.2k.com/supercard/,wwe.2k.com,gb,grossing,99,2026-12-11
+963067330,쿠키런: 오븐브레이크,Devsisters,https://game.devsisters.com/ko/cookierun,game.devsisters.com,kr,grossing,99,2026-12-11
+1061802598,GTA: Liberty City Stories,Rockstar Games,http://www.rockstargames.com/,rockstargames.com,mx,free,99,2026-12-11
+808762868,Çanak Okey Plus,Zynga Inc.,https://www.zynga.com,zynga.com,tr,grossing,99,2026-12-11
+1538377416,My Home My World™: Clean ASMR,Topzest Games Limited,https://behefun.com/,behefun.com,tr,free,99,2026-12-11
+1335555533,هجولة الطارة,SAUD ALOTAIBI,https://shullahstudio.com/app-ads.txt,shullahstudio.com,sa,free,99,2026-12-11
+1461777990,Scopa Online - Gioco di carte,EpochalStorm Games S.R.L,http://www.lascopaonline.it,lascopaonline.it,it,free,99,2026-12-11
+6745206863,X-Clash: Survival Strategies,9z Games(HK),,,es,grossing,99,2026-12-11
 6824124102,Street League Football,Hues House LLC,,,us,free,100,2026-12-11
-6755585789,チート勇者～インベントリ攻略ゲー～RPG,"5minlab Co., Ltd.",https://overgearedhero.com,overgearedhero.com,jp,grossing,100,2026-12-11
+6829641290,BlockVerse: ColorBlast,EASY PLAY GAME TECHNOLOGY LIMITED,http://easyplaygame.ltd,easyplaygame.ltd,ca,free,100,2026-12-11
+6791394610,Champion Forge: Idle RPG,MOBIBRAIN TECHNOLOGY PTE. LTD.,https://mobibrain.net,mobibrain.net,au,free,100,2026-12-11
+1475440231,The Seven Deadly Sins,Netmarble Corporation,http://company.netmarble.com/en,company.netmarble.com,mx,grossing,100,2026-12-11
+1031150328,انتقام السلاطين,ONEMT,https://www.onemt.com/,onemt.com,sa,grossing,100,2026-12-11
