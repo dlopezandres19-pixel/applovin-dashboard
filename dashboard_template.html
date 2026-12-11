@@ -206,6 +206,32 @@
   </div>
   <div class="source-line" id="valSource"></div>
 
+  <!-- ══ SECTION 3: IN-APP SUPPLY ══ -->
+  <div class="section-header">
+    <div class="section-label">③ In-App Supply — sellers.json</div>
+    <div class="section-line"></div>
+    <div class="section-sub" id="inappSub"></div>
+  </div>
+
+  <div id="inappBody">
+    <div class="kpi-row" id="inappKpis"></div>
+    <div class="charts-row" style="margin-top:18px;">
+      <div class="panel full">
+        <div class="panel-title">Seller Accounts by Ad Network</div>
+        <div class="panel-subtitle">Distinct seller_ids in each network's public sellers.json · Weekly snapshot</div>
+        <div class="chart-wrap-tall"><canvas id="cSellers"></canvas></div>
+        <div class="val-notes" id="sellersNotes"></div>
+        <div class="chart-def"><strong>What this shows:</strong> every ad network publishes a <em>sellers.json</em> file (IAB standard) listing each account authorised to sell ad inventory through it — app publishers, plus intermediaries that resell. Each point is the number of distinct accounts in that file on the run date. It is the supply-side analogue of the pixel count above: an account is <em>authorised</em> to sell through the network, not necessarily generating revenue, and the file covers all apps (games and non-games). Unlike BuiltWith there is no publication lag or restatement — it is a snapshot of the day. Weeks where a file could not be downloaded, or shrank by more than 30% (a likely broken publish), are left blank.</div>
+      </div>
+      <div class="panel full">
+        <div class="panel-title">AppLovin — Gross Adds vs. Churn</div>
+        <div class="panel-subtitle">Seller accounts added / removed between consecutive accepted runs</div>
+        <div class="chart-wrap" id="sellersChurnBox"><canvas id="cSellersChurn"></canvas></div>
+        <div class="chart-def"><strong>What this shows:</strong> the seller_id lists of two consecutive runs are compared one by one. <strong>Gross adds</strong> = accounts in this week's file that were not in the previous one; <strong>Churned</strong> = accounts that disappeared. Unlike the BuiltWith churn above, this is exact (not net of re-installs). <strong>Churn %</strong> = churned ÷ accounts at the previous run.</div>
+      </div>
+    </div>
+  </div>
+
   <!-- Methodology -->
   <div class="method">
     <div class="method-title">📊 Data Sources &amp; Methodology</div>
@@ -216,6 +242,7 @@
       <div class="note-item"><div class="note-num">④</div><div class="note-text"><strong>Restatements:</strong> BuiltWith re-crawls and can revise past weeks. The series always shows the latest figures; revisions are logged in the Data Quality table.</div></div>
       <div class="note-item"><div class="note-num">⑤</div><div class="note-text"><strong>Churn &amp; traffic tiers:</strong> "Expired" sites are only reported for BuiltWith's current snapshot, so gross adds and churn are built run-to-run from the weekly runs forward; churn is net of sites that return from expired to live. Top 1M / 100k / 10k use BuiltWith's periodically refreshed traffic-rank list — a one-week step across all tiers (e.g. late Sep-2026) can reflect a list refresh rather than new large merchants.</div></div>
       <div class="note-item"><div class="note-num">⑥</div><div class="note-text"><strong>Valuation:</strong> Capital IQ NTM P/E (SP_PE_FWD) and NTM EV/EBITDA (SP_TEV_EBITDA_FWD), monthly end-of-period; the latest point is the workbook's pricing date. "NM" (not meaningful) values are left blank. Updated manually from APP_Dashboard.xlsx. APP share price on the pixel chart: daily close (Yahoo Finance / Nasdaq), last close on or before each Saturday; refreshed on every run.</div></div>
+      <div class="note-item"><div class="note-num">⑦</div><div class="note-text"><strong>In-app supply (sellers.json):</strong> public IAB sellers.json files of AppLovin, Unity (ironSource) and Mintegral, downloaded every weekly run. Counts are distinct seller_ids; adds and churn come from comparing the full ID lists with the previous accepted run. A file that fails to download, or shrinks by more than 30%, is flagged and skipped so it never shows up as churn. History starts with the first automated run.</div></div>
     </div>
   </div>
 
@@ -494,6 +521,85 @@ const DATA = /*__DATA__*/null;
       type:'line', data:{labels, datasets}, options:o,
       plugins:[lastPointLabel(`${S} ${fmtMonth(labels[li])}: ${fmt(sLast,1)}x`, '#1b3a5c'), quarterPlugin(labels)],
     });
+  }
+
+  // ── Section ③: in-app supply (sellers.json) ──
+  renderSellers();
+  function renderSellers() {
+    const S = DATA.inapp && DATA.inapp.sellers;
+    const body = document.getElementById("inappBody");
+    if (!S || !(S.weekly || []).length) {
+      body.innerHTML = '<div class="panel"><div class="empty">In-app supply data starts with the first automated run of inapp_sellers.py.</div></div>';
+      return;
+    }
+    const NET_COLORS = {applovin:'#1b3a5c', unity:'#e8a020', mintegral:'#1a7a6e'};
+    const nets = Object.keys(S.networks);
+    const label = n => S.networks[n] || n;
+    const NUMK = ["total_sellers","publishers","intermediaries","both","confidential","unique_domains","gross_adds","churned","net_adds","churn_pct"];
+    const rowsS = S.weekly.map(r => { const o = {...r}; NUMK.forEach(k => o[k] = num(o[k])); return o; });
+    const dates = [...new Set(rowsS.map(r => r.run_date))].sort();
+    const by = {}; rowsS.forEach(r => (by[r.network] = by[r.network] || {})[r.run_date] = r);
+    const good = r => r && (r.status === "ok" || r.status === "baseline");
+    const series = n => dates.map(d => good(by[n] && by[n][d]) ? by[n][d].total_sellers : null);
+    const lastGood = n => [...dates].reverse().map(d => by[n] && by[n][d]).find(good);
+    const lastOk = n => [...dates].reverse().map(d => by[n] && by[n][d]).find(r => r && r.status === "ok");
+
+    const latest = dates[dates.length - 1];
+    const issues = nets.filter(n => by[n] && by[n][latest] && !good(by[n][latest]))
+                       .map(n => `${label(n)}: ${by[n][latest].status === "suspect" ? "file shrank >30%, skipped" : "download failed"}`);
+    document.getElementById("inappSub").textContent =
+      `Public IAB sellers.json · Weekly · ${fmtDate(dates[0])} – ${fmtDate(latest)} · n=${dates.length} run${dates.length > 1 ? "s" : ""}` +
+      (issues.length ? ` · ⚠ ${issues.join("; ")}` : "");
+
+    const al = lastGood("applovin") || {}, alOk = lastOk("applovin"), un = lastGood("unity");
+    const ratio = al.total_sellers && un && un.total_sellers ? al.total_sellers / un.total_sellers : null;
+    const kp = [
+      { stripe:"var(--c-app)", label:"AppLovin seller accounts", value:fmt(al.total_sellers),
+        extra: alOk ? pill(alOk.net_adds, 0, "") : "", sub: alOk ? `Net adds, run of ${fmtDate(alOk.run_date)}` : "Adds start after the second run" },
+      { stripe:"var(--accent-light)", label:"AppLovin publishers", value:fmt(al.publishers),
+        extra:"", sub:`${al.total_sellers ? fmt(100 * al.publishers / al.total_sellers, 1) : "–"}% of accounts · ${fmt(al.unique_domains)} distinct domains` },
+      { stripe:"var(--negative)", label:"AppLovin weekly churn", value: alOk ? fmt(alOk.churn_pct, 2) + "%" : "–",
+        extra:"", sub: alOk ? `Dropped ${fmt(alOk.churned)} · Added ${fmt(alOk.gross_adds)}` : "Starts after the second run" },
+      { stripe:"var(--c-peer1)", label:"Unity (ironSource) accounts", value: un ? fmt(un.total_sellers) : "–",
+        extra: un && lastOk("unity") ? pill(lastOk("unity").net_adds, 0, "") : "", sub: un ? `As of ${fmtDate(un.run_date)}` : "Not available" },
+      { stripe:"var(--c-peer3)", label:"AppLovin ÷ Unity", value: ratio === null ? "–" : fmt(ratio, 2) + "x",
+        extra:"", sub:"Seller accounts, latest good run of each" },
+    ];
+    document.getElementById("inappKpis").innerHTML = kp.map(k =>
+      `<div class="kpi-card" style="--stripe:${k.stripe}"><div class="kpi-label">${k.label}</div><div class="kpi-value">${k.value}</div>${k.extra}<div class="kpi-sub">${k.sub}</div></div>`).join("");
+
+    const so = opts("", 0, true);
+    so.plugins.tooltip.callbacks.title = c => fmtDate(c[0].label);
+    new Chart(document.getElementById("cSellers"), {
+      type:'line',
+      data:{labels:dates, datasets:nets.map(n => lineDs(label(n), series(n), NET_COLORS[n] || '#6B4EAF',
+        {pointRadius: dates.length < 6 ? 3 : 0, borderWidth: n === "applovin" ? 2.25 : 2}))},
+      options:so, plugins:[quarterPlugin(dates)],
+    });
+    if (al.total_sellers) {
+      const first = rowsS.find(r => r.network === "applovin" && good(r));
+      document.getElementById("sellersNotes").innerHTML =
+        `<div class="val-note">AppLovin: ${fmt(al.total_sellers)} seller accounts as of ${fmtDate(al.run_date)}` +
+        (first && first.run_date !== al.run_date ? ` — ${sign((al.total_sellers / first.total_sellers - 1) * 100, 1)} since ${fmtDate(first.run_date)}` : "") +
+        (ratio !== null ? `; ${fmt(ratio, 2)}x Unity (ironSource).` : ".") + `</div>`;
+    }
+
+    const cr = dates.map(d => by.applovin && by.applovin[d]).filter(r => r && r.status === "ok");
+    const box = document.getElementById("sellersChurnBox");
+    if (!cr.length) {
+      box.className = ""; box.innerHTML = '<div class="empty">Gross adds and churn start after two successful weekly runs.</div>';
+    } else {
+      const co = opts("", 0, true);
+      co.plugins.tooltip.callbacks.title = c => fmtDate(c[0].label);
+      new Chart(document.getElementById("cSellersChurn"), {
+        type:'bar',
+        data:{labels:cr.map(r => r.run_date), datasets:[
+          {label:'Gross adds', data:cr.map(r => r.gross_adds), backgroundColor:'#2e6da4', borderRadius:2, maxBarThickness:18},
+          {label:'Churned', data:cr.map(r => r.churned), backgroundColor:'#c0392b', borderRadius:2, maxBarThickness:18},
+        ]},
+        options:co, plugins:[quarterPlugin(cr.map(r => r.run_date))],
+      });
+    }
   }
 })();
 </script>
