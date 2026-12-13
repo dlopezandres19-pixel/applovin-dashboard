@@ -2,3 +2,6 @@ run_date,network,status,url_used,total_sellers,publishers,intermediaries,both,co
 2026-12-11,applovin,baseline,https://www.applovin.com/sellers.json,6705,6689,10,6,56,6464,,,,,1.0,first run — adds/churn start next week
 2026-12-11,mintegral,baseline,https://www.mintegral.com/sellers.json,2663,2650,13,0,0,2577,,,,,,first run — adds/churn start next week
 2026-12-11,unity,baseline,https://www.ironsrc.com/sellers.json,6464,6463,1,0,0,6237,,,,,1,first run — adds/churn start next week
+2026-12-13,applovin,ok,https://www.applovin.com/sellers.json,6706,6690,10,6,56,6465,1,0,1,0.0,1.0,vs 2026-12-11
+2026-12-13,mintegral,ok,https://www.mintegral.com/sellers.json,2730,2717,13,0,0,2636,181,114,67,4.281,,vs 2026-12-11
+2026-12-13,unity,ok,https://www.ironsrc.com/sellers.json,6518,6517,1,0,0,6291,54,0,54,0.0,1,vs 2026-12-11
