@@ -8,3 +8,6 @@ run_date,network,status,url_used,total_sellers,publishers,intermediaries,both,co
 2026-12-19,applovin,ok,https://www.applovin.com/sellers.json,6721,6705,10,6,56,6480,15,0,15,0.0,1.0,vs 2026-12-13
 2026-12-19,mintegral,ok,https://www.mintegral.com/sellers.json,2646,2634,12,0,0,2562,120,204,-84,7.473,,vs 2026-12-13
 2026-12-19,unity,ok,https://www.ironsrc.com/sellers.json,6665,6664,1,0,0,6436,147,0,147,0.0,1,vs 2026-12-13
+2026-12-26,applovin,ok,https://www.applovin.com/sellers.json,6730,6714,10,6,56,6489,9,0,9,0.0,1.0,vs 2026-12-19
+2026-12-26,mintegral,ok,https://www.mintegral.com/sellers.json,2620,2608,12,0,0,2532,149,175,-26,6.614,,vs 2026-12-19
+2026-12-26,unity,ok,https://www.ironsrc.com/sellers.json,6808,6807,1,0,0,6579,143,0,143,0.0,1,vs 2026-12-19
